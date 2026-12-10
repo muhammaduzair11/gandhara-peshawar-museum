@@ -1,0 +1,1506 @@
+[
+ {
+  "topic": "Peshawar Museum (Khyber Pakhtunkhwa, Pakistan): founding, building, collection, famous objects, digitisation",
+  "facts": [
+   {
+    "claim": "The Peshawar Museum was established in November 1907, in the Victoria Memorial Hall (also called Victoria Hall), built in memory of Queen Victoria.",
+    "confidence": "high",
+    "sources": [
+     "https://kparchaeology.gkp.pk/peshawar-museum/",
+     "https://en.wikipedia.org/wiki/Peshawar_Museum"
+    ],
+    "note": "Day of the month unknown. The official KP Directorate page and Wikipedia agree on November 1907. Sehrai and Waqar (Journal of Asian Civilizations, QAU) reportedly give 1905 for the hall or museum; this is probably the building or planning date but is unreconciled. Use 'November 1907' for the museum."
+   },
+   {
+    "claim": "The Victoria Memorial Hall was built 1906-07 at a cost of Rs.60,000: Rs.45,000 donated by the public and Rs.15,000 by the Director General of Archaeology in India.",
+    "confidence": "medium",
+    "sources": [
+     "https://kparchaeology.gkp.pk/peshawar-museum/"
+    ],
+    "note": "Single official source. Other sources give 1905 or 1906-07 for construction; the exact completion date is unknown."
+   },
+   {
+    "claim": "The architect is reported as Colonel Sir Samuel Swinton Jacob (Royal Engineer, Jaipur PWD), but only in secondary sources.",
+    "confidence": "low",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Samuel_Swinton_Jacob",
+     "https://jac.qau.edu.pk/index.php/jac/article/download/114/85"
+    ],
+    "note": "Jacob's Wikipedia page lists Peshawar Museum as 'Built 1907 as Victoria Memorial Hall' with no inline citation. A search snippet of Sehrai and Waqar's QAU paper credits him, but I could not open the paper (HTTP 403). The official KP page, Dawn and Wikipedia's museum article name no architect. Verify with the Sehrai paper or ASI Annual Report 1906-07 (Marshall) before printing, or say 'attributed to'."
+   },
+   {
+    "claim": "Architectural style is described variously as British and Mughal blend (official KP page), syncretic British/Hindu/Buddhist/Mughal-Islamic (Wikipedia), Indo-Saracenic (Friday Times), and 'Curzonian' Victorian-Mughal (a museum research officer quoted by Dawn). The hall is two-storeyed, of red brick, with a main hall, two side aisles on each floor, four cupolas and small corner pinnacles.",
+    "confidence": "medium",
+    "sources": [
+     "https://kparchaeology.gkp.pk/peshawar-museum/",
+     "https://www.dawn.com/news/1435775/heritage-stories-in-stone",
+     "https://www.thefridaytimes.com/16-Nov-2025/kanishka-s-gold-coin-kalash-effigies-gandhara-treasures-peshawar"
+    ],
+    "note": "Red brick comes from Dawn only; the official page does not state materials."
+   },
+   {
+    "claim": "Later extensions: 1969-70 one hall added on each of the east and west sides (total three exhibition halls); 1974-75 a second storey added to those side halls; 2004-05 a new block with two galleries, two storage halls, Directorate offices, a conservation laboratory and a cafeteria, plus renovation of the historic hall.",
+    "confidence": "medium",
+    "sources": [
+     "https://kparchaeology.gkp.pk/peshawar-museum/",
+     "https://en.wikipedia.org/wiki/Peshawar_Museum"
+    ],
+    "note": "1969-70 and 1974-75 come from the official KP page; the 2004-05 block is from Wikipedia (which cites Frontier Archaeology II, 2004). The Friday Times says 'additional halls in 1969'."
+   },
+   {
+    "claim": "The museum was founded to house Gandharan sculptures, with the collection built from Shah-ji-ki-Dheri (Peshawar), Sahri Bahlol and Takht-i-Bahi (Mardan) and Jamal Garhi, plus other Gandharan sites excavated by British scholars.",
+    "confidence": "high",
+    "sources": [
+     "https://kparchaeology.gkp.pk/peshawar-museum/"
+    ],
+    "note": "Official page. Dawn adds that the Archaeological Survey of India supplied excavated Buddhist artefacts."
+   },
+   {
+    "claim": "The museum is administered by the Directorate of Archaeology and Museums, Government of Khyber Pakhtunkhwa. Website: kparchaeology.gkp.pk (Wikipedia lists the older kparchaeology.com).",
+    "confidence": "high",
+    "sources": [
+     "https://kparchaeology.gkp.pk/peshawar-museum/",
+     "https://en.wikipedia.org/wiki/Peshawar_Museum"
+    ]
+   },
+   {
+    "claim": "Galleries: Wikipedia lists four (Gandhara and Greco-Buddhist Art; Numismatics; Mughal and Persian Islamic Art; Middle Age and British Rule to Present). The Friday Times describes Buddhist sculpture (first floor), coins, and a provincial or ethnographic gallery with Kalash effigies.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Peshawar_Museum",
+     "https://www.thefridaytimes.com/16-Nov-2025/kanishka-s-gold-coin-kalash-effigies-gandhara-treasures-peshawar"
+    ],
+    "note": "The official KP page gives no gallery count. Current official gallery names are unconfirmed."
+   },
+   {
+    "claim": "Location: Saddar area of Peshawar, near the Cantonment (Friday Times). Wikipedia gives coordinates 34°00'28\"N 71°33'30\"E. Dawn says the hall was linked by an overhead bridge to the nearby Governor House.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.thefridaytimes.com/16-Nov-2025/kanishka-s-gold-coin-kalash-effigies-gandhara-treasures-peshawar",
+     "https://en.wikipedia.org/wiki/Peshawar_Museum",
+     "https://www.dawn.com/news/1435775/heritage-stories-in-stone"
+    ],
+    "note": "No street address was confirmed for the museum itself. The Directorate's address is listed as Jail Road, Civil Secretariat, Peshawar; do not present that as the museum's address. Commonly cited as being on Sir Syed Road, but that was not verified here. Verify before printing."
+   },
+   {
+    "claim": "Collection size figures conflict. Wikipedia says 'almost 14,000 items' (tagged citation needed); several web pages give 14,101, 14,156 or 14,168; Express Tribune (2010) said over 4,000 artefacts; a fan site lists 4,247 pieces (936 on display, 3,311 in store); UrduPoint (2023) said 30,000. No official inventory was found.",
+    "confidence": "low",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Peshawar_Museum",
+     "https://tribune.com.pk/story/23268/entertainment",
+     "https://sites.google.com/site/gandhaha/peshawar/collection",
+     "https://www.urdupoint.com/en/pakistan/world-lone-ghandhara-art-museum-at-peshawar-i-1762653.html"
+    ],
+    "note": "Recommend not stating a hard number; say 'one of the largest Gandhara collections in the world', or ask the Directorate for the figure. 14,000 covers all categories, not just Gandharan sculpture. Wikipedia gives the coin collection as 8,625 coins (4,510 pre-Islamic), also uncited inline."
+   },
+   {
+    "claim": "Great Buddha of Sahri Bahlol: a colossal Gandharan Buddha excavated 1909 (some sources 1909-10) at Sahri Bahlol near Takht-i-Bahi, Mardan. Dated 1st-2nd century CE by the museum head quoted in Dawn. In 2018-19 it was lent abroad for the first time, to the Museum Rietberg Zurich, for 'Next Stop Nirvana' (12 Dec 2018 to 31 Mar 2019), insured at about $20 million, and returned safely.",
+    "confidence": "high",
+    "sources": [
+     "https://www.dawn.com/news/1476429",
+     "https://www.swissinfo.ch/eng/culture/peshawar-to-zurich_how-you-move-a-priceless-1.5-ton-buddha-across-continents/44750306",
+     "https://www.dawn.com/news/1451125/buddha-statue-features-in-swiss-exhibition"
+    ],
+    "note": "Dimensions conflict. Weight: about 1.5 t (Swissinfo, The News, Wikipedia), 1,700 kg (Khaleej Times), almost 2 t (another report). Height: about 3 m (Swissinfo), 365 cm (Arab News, citing KP archaeology officials), or 8 ft 4 in (about 2.5 m), nearly 9 ft with pedestal (Dawn). Dawn 2019 omits weight. State 'about 1.5 tonnes, about 3 m' only with 'approximately'. Curator Johannes Beltz is paraphrased in Swissinfo as calling it almost perfectly intact."
+   },
+   {
+    "claim": "Other objects associated with the Peshawar Museum: a Hariti and Panchika (goddess of fertility and god of wealth) pairing; the 'Fasting Siddhartha' type of sculpture; the First Meditation of Siddhartha (black schist, 2nd-3rd c. AD); Maya's dream; Great Departure panels; Devadatta's Assassins panel; Avalokiteshvara; a Buddhist triad similar to the Brussels Buddha (Wikipedia); a Kanishka I gold coin (c. 127-150 CE per Friday Times); Kalash wooden effigies; early Qurans and Mughal manuscripts.",
+    "confidence": "low",
+    "sources": [
+     "https://www.dawn.com/news/1435775/heritage-stories-in-stone",
+     "https://www.thefridaytimes.com/16-Nov-2025/kanishka-s-gold-coin-kalash-effigies-gandhara-treasures-peshawar",
+     "https://en.wikipedia.org/wiki/Peshawar_Museum"
+    ],
+    "note": "These come from news features and Wikipedia, not museum catalogues. For each, get the accession number, findspot and display status from the Directorate. Maitreya bodhisattvas were searched but not confirmed. The Kanishka gold coin's inclusion rests on the Friday Times alone."
+   },
+   {
+    "claim": "The Kanishka casket: the original gilded copper reliquary is held by the Peshawar Museum. The museum copy and the British Museum copy are replicas made when the BM cleaned it in 1960-64. Found 1908-09 at Shah-ji-ki-Dheri in a deposit chamber under the Kanishka stupa (excavation report by D. B. Spooner). Kharosthi inscription dated to year 1 of Kanishka.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kanishka_casket",
+     "https://gandhari-texts.sydney.edu.au/edition/gilded-bronze-reliquary-casket-shah-ji-ki-%e1%b8%8dheri-peshawar/"
+    ],
+    "note": "Wikipedia says the original is in Peshawar and the copy in London, while a search summary noted that some scholars argue both are copies. The 'original in Peshawar' claim is not fully settled and the Peshawar casket is not clearly confirmed to be on display. The three bone relics went to Burma in 1910 and are in a shrine at Mandalay Hill, not in Peshawar. The inscription naming the Greek artist Agesilas has since been revised (Mrs. Myer 1966; Organ 1964 restoration report). Check the Sydney Gandhari Texts edition for the inscription reading."
+   },
+   {
+    "claim": "Harvard CAMLab 'Digital Gandhara' project began a partnership with the KP Directorate of Archaeology and Museums in fall 2024. The Peshawar Museum was its first site; the work was comprehensive 3D scanning and high-resolution photography, under the guidance of leading scholars. The announcement also mentions a planned digital archive of sites and museum holdings. Partners thanked: Directorate, Peshawar Museum, Government of KP, Guardians of Gandhara, Glorisun Charitable Foundation.",
+    "confidence": "high",
+    "sources": [
+     "https://camlab.fas.harvard.edu/project/digital-gandhara/"
+    ],
+    "note": "No completion date, object count or public release was found. Do not claim an online archive exists yet."
+   },
+   {
+    "claim": "DiGA (Digitization of Gandharan Artefacts, Ruhr University Bochum, CERES) digitised and catalogued 1,791 Buddhist sculptures at the Dir Museum (Chakdara) and the Italian mission house at Saidu Sharif (Swat), not at Peshawar Museum. It ran 02/2021 to 01/2024, funded by Germany's BMBF, and collaborates with the KP Directorate.",
+    "confidence": "medium",
+    "sources": [
+     "https://ceres.rub.de/research/projects/diga-projekt/",
+     "https://ceres.rub.de/en/news/the-best-way-to-move-forward-is-to-share-this-data-openly/"
+    ],
+    "note": "No source found linking DiGA to Peshawar Museum collections. Exact project end date may differ by page."
+   },
+   {
+    "claim": "Earlier scanning: a 2020 Ancient Punjab paper describes terrestrial laser scanning of Peshawar Museum sculptures.",
+    "confidence": "low",
+    "sources": [
+     "https://pu.edu.pk/images/journal/archaeological/PDF/4_V8_20.pdf"
+    ],
+    "note": "Known only from a search summary; not opened."
+   },
+   {
+    "claim": "First curator and early history: Dawn says Aurel Stein was first curator in 1906, before the hall became a museum; the Tribune also names Stein as first curator. Dawn says the hall was previously a ballroom for British officers, which conflicts with the memorial-hall account.",
+    "confidence": "low",
+    "sources": [
+     "https://www.dawn.com/news/1435775/heritage-stories-in-stone",
+     "https://tribune.com.pk/story/23268/entertainment"
+    ],
+    "note": "Dawn is a feature article and its dates are internally inconsistent. Do not use the ballroom or Stein claim without a primary source."
+   }
+  ],
+  "misconceptions": [
+   "The Fasting Buddha (Fasting Siddhartha, from Sikri) is in the Lahore Museum, not Peshawar. Some travel blogs and a Dawn piece mention fasting Buddha sculptures at Peshawar, but those are other pieces. Do not label Peshawar's as the famous Sikri one.",
+   "The Peshawar Museum is not the same as the 'Peshawar Gandhara Museum' hotel exhibits or the Serena Hotel display; the latter is separate and not part of the museum.",
+   "The Victoria Memorial Hall in Kolkata (architect William Emerson, 1906-1921) is a different building; do not conflate its architect with Peshawar's.",
+   "The bone relics from the Kanishka casket are not in Peshawar; they were sent to Burma in 1910 and are in Mandalay.",
+   "DiGA (Bochum) digitised Swat and Dir museums, not Peshawar Museum; the Peshawar scanning announced publicly is Harvard CAMLab's Digital Gandhara.",
+   "The Great Buddha of Sahri Bahlol is not at Takht-i-Bahi itself, though found near it; reports give the weight as 1.5 to nearly 2 tonnes, so quote 'about'.",
+   "The Gandhara museum collection total is not officially published; '14,000' is unsourced on Wikipedia."
+  ],
+  "quotes": [
+   {
+    "text": "almost perfectly intact",
+    "source": "Curator Johannes Beltz, as reported by Swissinfo (2019), https://www.swissinfo.ch/eng/culture/peshawar-to-zurich_how-you-move-a-priceless-1.5-ton-buddha-across-continents/44750306",
+    "public_domain": false
+   }
+  ],
+  "key": "museum",
+  "verification": {
+   "checks": [
+    {
+     "claim": "Peshawar Museum established Nov 1907 in Victoria Memorial Hall (Victoria Hall), built in memory of Queen Victoria.",
+     "verdict": "confirmed",
+     "source": "https://kparchaeology.gkp.pk/peshawar-museum/ ; https://en.wikipedia.org/wiki/Peshawar_Museum ; Dawn https://www.dawn.com/news/1435775/heritage-stories-in-stone (hall became museum 1907). Note: some secondary sources give 1905/1906, but 1907 is the consistent figure."
+    },
+    {
+     "claim": "Hall built 1906-07 at Rs.60,000: Rs.45,000 public, Rs.15,000 from Director General of Archaeology in India.",
+     "verdict": "confirmed",
+     "source": "https://kparchaeology.gkp.pk/peshawar-museum/ (official KP page states exactly this; also repeated by Graana). Single-origin figure, not independently documented elsewhere."
+    },
+    {
+     "claim": "Architectural style descriptions; two-storeyed red brick hall, main hall, two side aisles per floor, four cupolas, corner pinnacles.",
+     "verdict": "confirmed",
+     "source": "KP page (British and Mughal blend; main hall, two side aisles on ground and first floors, four cupolas, corner pinnacles); Wikipedia ('syncretic' British/Hindu/Buddhist/Mughal-Islamic, two-storey); Dawn (research officer calls it 'Curzonian', Victorian-Mughal, red brick). 'Indo-Saracenic' (Friday Times) and 'red brick' for the whole structure not independently verified by me; the Dawn page confirms red-brick colonial look."
+    },
+    {
+     "claim": "Extensions: 1969-70 one hall each on east and west; 1974-75 second storey added to side halls; 2004-05 new block with two galleries, two storage halls, Directorate offices, conservation lab, cafeteria, plus renovation of historic hall.",
+     "verdict": "confirmed",
+     "source": "1969-70 and 1974-75: https://kparchaeology.gkp.pk/peshawar-museum/ . 2004-05 block details and renovation: https://en.wikipedia.org/wiki/Peshawar_Museum (not on the KP page). Note: Wikipedia says 'two more [halls] added in 1969-70', consistent with three halls total."
+    },
+    {
+     "claim": "Museum founded to house Gandharan sculptures from Shah-ji-ki-Dheri, Sahri Bahlol, Takht-i-Bahi and (later) Jamal Garhi, plus other sites excavated by British scholars.",
+     "verdict": "corrected",
+     "corrected_claim": "The official KP page lists Shah-ji-ki-Dheri, Sahri Bahlol, Takht-i-Bahi and 'later' Jamal Garhi as sources of the Gandharan sculptures; keep the 'later' qualifier on Jamal Garhi, and avoid implying all sites were in the founding collection.",
+     "source": "https://kparchaeology.gkp.pk/peshawar-museum/"
+    },
+    {
+     "claim": "Administered by Directorate of Archaeology and Museums, Govt of KP; website kparchaeology.gkp.pk (Wikipedia lists older kparchaeology.com).",
+     "verdict": "confirmed",
+     "source": "https://kparchaeology.gkp.pk/peshawar-museum/ ; Wikipedia lists www.kparchaeology.com. Search result also notes KP govt set up its own Directorate in 1992 (museum previously run by Peshawar Municipality after 1907) - low-risk extra context, from a search summary only."
+    },
+    {
+     "claim": "Galleries: Wikipedia lists four (Gandhara and Greco-Buddhist; Numismatics; Mughal and Persian Islamic Art; Middle Age and British Rule to Present); Friday Times describes Buddhist sculpture, coins, provincial/ethnographic gallery with Kalash effigies.",
+     "verdict": "confirmed",
+     "source": "Wikipedia https://en.wikipedia.org/wiki/Peshawar_Museum confirms the four-gallery list (last includes tribal culture and weaponry). Friday Times description not independently checked by me; treat as attributed-only."
+    },
+    {
+     "claim": "Location in Saddar near the Cantonment; coordinates 34°00'28\"N 71°33'30\"E; Dawn says hall linked by overhead bridge to Governor House.",
+     "verdict": "confirmed",
+     "source": "Coordinates: https://en.wikipedia.org/wiki/Peshawar_Museum . Overhead bridge: Dawn https://www.dawn.com/news/1435775/heritage-stories-in-stone (hall was a ballroom for British army/administrators at the Governor House; overhead bridge connected the two). 'Saddar' wording not independently verified by me."
+    },
+    {
+     "claim": "Great Buddha of Sahri Bahlol: excavated 1909 at Sahri Bahlol near Takht-i-Bahi, Mardan; 1st-2nd century CE; first loan abroad to Museum Rietberg Zurich for 'Next Stop Nirvana' (12 Dec 2018 - 31 Mar 2019); insured ~ $20 million; returned safely.",
+     "verdict": "corrected",
+     "corrected_claim": "Excavated 1909 by a British team at Sahri Bahlol (Swissinfo, Dawn); dated 1st-2nd century CE (Dawn, April 2019). Lent to Museum Rietberg Zurich under an MoU signed spring 2018, shown 12 Dec 2018-31 Mar 2019 in 'Next Stop Nirvana', returned to Peshawar Museum afterwards. The $20 million insurance figure is an official's statement ('some 20 million dollars' per Dawn; KP minister to Arab News), not an independent appraisal; attribute it. 'First time abroad' is official/embassy framing: the Museum said smaller objects had travelled earlier (e.g. ~40 artefacts to South Korea in 2017) and this was the first time a statue this large left the country, so say 'first time a sculpture of this size left Pakistan' rather than 'first lent abroad'. Reported height varies (about 3 m per Swissinfo; 365 cm per The News/Arab News; Dawn gives 8 ft 4 in, nearly 9 ft with pedestal) and weight ~1.5 tons (Swissinfo) vs 'almost two tons' (Dawn): use hedged or attributed figures.",
+     "source": "https://www.dawn.com/news/1476429 ; https://www.dawn.com/news/1451125 ; https://www.swissinfo.ch/eng/culture/peshawar-to-zurich_how-you-move-a-priceless-1.5-ton-buddha-across-continents/44750306 ; https://www.arabnews.com/node/1420146"
+    },
+    {
+     "claim": "Kanishka casket: original gilded copper reliquary held by Peshawar Museum; museum copy and BM copy are replicas made when BM cleaned it in 1960-64; found 1908-09 at Shah-ji-ki-Dheri under Kanishka stupa (Spooner); Kharosthi inscription dated year 1 of Kanishka.",
+     "verdict": "corrected",
+     "corrected_claim": "Found in the 1908-09 excavations at Shah-ji-ki-Dheri (confirmed). Held in Peshawar Museum; official accounts (Museum and British Museum) treat the Peshawar piece as the original and the BM piece as a copy, but the BM has said it made two copies when conserving the original (R. M. Organ, British Museum Quarterly 1964, pp. 46-51), keeping one and sending one to Peshawar with the original, and some scholars argue it is uncertain which object is displayed in Peshawar or that both are copies. So do not state flatly that the Peshawar object is the original and avoid 'the museum copy' wording without that caveat. Also the casket is commonly described as gilded bronze/copper (Sydney Gandhari texts: 'gilded bronze'); say 'gilded copper alloy (bronze)'. The 1960-64 date range and the 'year 1 of Kanishka' inscription date were not verified by me; the Sydney Gandhari Texts edition is the place to check the Kharosthi reading.",
+     "source": "https://gandhari-texts.sydney.edu.au/edition/gilded-bronze-reliquary-casket-shah-ji-ki-%e1%b8%8dheri-peshawar/ ; https://en.wikipedia.org/wiki/Kanishka_Casket ; Organ 1964, British Museum Quarterly"
+    },
+    {
+     "claim": "Harvard CAMLab Digital Gandhara partnership with KP Directorate began fall 2024; Peshawar Museum first site; 3D scanning and high-res photography; planned digital archive; partners thanked: Directorate, Peshawar Museum, Government of KP, Guardians of Gandhara, Glorisun Charitable Foundation.",
+     "verdict": "confirmed",
+     "source": "https://camlab.fas.harvard.edu/project/digital-gandhara/ (fall 2024 start, Peshawar Museum first site, 3D scanning and photography, and the five thanked partners all confirmed on the page). 'Planned digital archive' and 'under the guidance of leading scholars' not separately checked."
+    },
+    {
+     "claim": "DiGA (Ruhr University Bochum, CERES) digitised/catalogued 1,791 Buddhist sculptures at Dir Museum (Chakdara) and the Italian mission house at Saidu Sharif (Swat), not at Peshawar Museum; ran 02/2021 to 01/2024; funded by BMBF; collaborates with KP Directorate.",
+     "verdict": "corrected",
+     "corrected_claim": "The DiGA concept paper (Ruhr University Bochum open-access publication, omp.ub.rub.de) gives a corpus of 1,791 sculptures: 1,444 at Dir Museum Chakdara and 347 in the MAIP mission house, Saidu Sharif, from 13 sites in Lower Dir and Swat; project ran roughly 2021-2024 and collaborates with the KP Directorate (KPDOAM). However, the project's own current 'About' page says 'around 1,500' Buddhist sculptures kept in the Dir Museum and the Peshawar Museum, so the claim 'not at Peshawar Museum' is not safe and the 1,791 figure is the original scope rather than a final tally. The exact dates 02/2021-01/2024 and BMBF funding for the main project were NOT confirmed by me (the CERES page shows only a preliminary 02/2017-10/2017 BMBF-logo phase). Recommend: do not put DiGA on the Peshawar Museum site as a Peshawar achievement, or word it as 'DiGA documented Gandharan sculptures in KP museums including Dir Museum Chakdara', and verify dates/funder with the DiGA team.",
+     "source": "https://diga.ceres.rub.de/en/about/ ; https://omp.ub.rub.de/index.php/RUB/catalog/book/204 ; https://ceres.rub.de/en/research/projects/diga"
+    },
+    {
+     "claim": "QUOTE: 'almost perfectly intact' - Curator Johannes Beltz, Swissinfo 2019.",
+     "verdict": "confirmed",
+     "source": "https://www.swissinfo.ch/eng/culture/peshawar-to-zurich_how-you-move-a-priceless-1.5-ton-buddha-across-continents/44750306 - fetched page has Johannes Beltz, curator at Museum Rietberg, saying the statue is 'almost perfectly intact which is very rare for such a massive sculpture'. Article dated 14 Feb 2019. The three-word quote is under the 15-word limit; attribute to Beltz as Museum Rietberg curator, no page number (web article)."
+    },
+    {
+     "claim": "Misconception check: the Fasting Buddha is in Lahore Museum, not Peshawar.",
+     "verdict": "corrected",
+     "corrected_claim": "Correct that the famous Fasting Buddha (Sikri) is in Lahore Museum, but note the Dawn feature on Peshawar Museum names a 'Fasting Buddha' among its displayed pieces, so a Peshawar Museum object with that label may exist (likely a different, smaller piece). Do not call Lahore's masterpiece Peshawar's; if the site shows any 'Fasting Buddha' at Peshawar, verify the specific object with the museum.",
+     "source": "https://www.dawn.com/news/1435775/heritage-stories-in-stone (not independently re-verified for Lahore holding in this run)"
+    }
+   ]
+  }
+ },
+ {
+  "topic": "Gandharan art (Peshawar Museum storytelling site): origins of the Buddha image, aniconism, Greco-Roman and Indian elements, materials, polychromy and gilding, iconography, narrative reliefs, Great Miracle at Sravasti",
+  "facts": [
+   {
+    "claim": "Where the first human images of the Buddha were made (Gandhara or Mathura) is unresolved. Both regions produced anthropomorphic Buddhas in roughly the 1st century CE, and each developed its own style. Safe phrasing: 'around the 1st century CE, in Gandhara and Mathura.'",
+    "confidence": "high",
+    "sources": [
+     "https://www.britannica.com/art/Gandhara-art",
+     "https://www.britannica.com/art/South-Asian-arts/Indian-sculpture-from-the-1st-to-4th-centuries-ce-Mathura",
+     "https://smarthistory.org/?p=48116"
+    ],
+    "note": "Britannica calls the priority question effectively insoluble given the circumstantial evidence, and its Gandhara entry says each school independently evolved its image about the 1st century CE. Do not write 'Gandhara invented the Buddha image'. Some scholars argue for Gandharan priority (e.g. Paul Williams, 2009). Others argue for Mathuran priority (e.g. J.E. van Lohuizen-de Leeuw), pointing to yaksha prototypes. I read these two positions only through secondary summaries (a BAS Library article and a blog quoting Williams), not the original books."
+   },
+   {
+    "claim": "Very few Gandharan Buddha images carry inscribed dates, and Gandharan dating is contested. Inscriptions use several different eras, and most excavations were not scientifically controlled. Many dates therefore rest on style.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.carc.ox.ac.uk/XDB/DMS/rediscoveryAndReceptionOfGandharanArt.pdf",
+     "https://www.carc.ox.ac.uk/XDB/DMS/9781803272337-3(1).pdf"
+    ],
+    "note": "A search summary reported the line 'only five out of thousands of Gandharan Buddha images carry inscribed dates'. I could not open the source paper, so use it as 'very few' and do not quote the number 'five' without checking. The Oxford CARC publications are the best source for chronology debates."
+   },
+   {
+    "claim": "The Bimaran gold reliquary casket, found in Afghanistan and now in the British Museum, shows standing Buddha figures and is often cited as an early candidate for a Gandharan Buddha image. Its date is disputed, from about 0-15 CE (Fussman, based on coins), to about 50-60 CE (British Museum), to the 2nd century CE.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Bimaran_Casket",
+     "https://zenodo.org/records/3492002/files/Cribb%202017.pdf"
+    ],
+    "note": "Found in Afghanistan, so it is not a Peshawar Museum object. Its date is a live debate, so say 'debated date' and do not give a single year. Check the Wikipedia citations against the British Museum record before relying on the figures. The Cribb 2017 PDF could not be read through the fetch tool. It is probably relevant (it links to British Museum record 1866,1229.1) but I did not verify its argument."
+   },
+   {
+    "claim": "The 'aniconic phase' theory says early Buddhist art (c. 3rd c. BCE to 1st c. CE, e.g. Sanchi, Bharhut, Amaravati) avoided showing the Buddha and used symbols instead. The symbols were footprints, an empty throne or seat, the wheel, the bodhi tree and the stupa. The theory was formulated by Alfred Foucher and became the standard reading for about a century.",
+    "confidence": "high",
+    "sources": [
+     "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/JR-ADM/huntin.htm",
+     "https://en.wikipedia.org/wiki/Aniconism_in_Buddhism"
+    ],
+    "note": "Huntington's article (see next fact) attributes the theory to Foucher, and I fetched that article directly."
+   },
+   {
+    "claim": "The aniconism theory is contested. Susan L. Huntington (1990) argued that the textual basis for a prohibition on Buddha images is thin. She argued that trees, wheels, stupas and empty thrones were objects of devotion in their own right, often shown as sacred sites, and not substitutes for a forbidden image. Vidya Dehejia (1991) agreed there was no true 'aniconic phase' but found Huntington's explanation too rigid and stressed the multiple meanings of emblems. The debate continues.",
+    "confidence": "high",
+    "sources": [
+     "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/JR-ADM/huntin.htm",
+     "https://en.wikipedia.org/wiki/Aniconism_in_Buddhism"
+    ],
+    "note": "Citation: S. L. Huntington, 'Early Buddhist Art and the Theory of Aniconism', Art Journal 49(4), Winter 1990, pp. 401-408. Dehejia, 'Aniconism and the Multivalence of Emblems', Ars Orientalis 21 (1991). I took the Dehejia details from the Wikipedia article and a search summary, not from the paper itself. Phrase it on the site as 'scholars disagree whether this was a deliberate avoidance or a different way of honouring the Buddha'."
+   },
+   {
+    "claim": "Gandharan Buddhas show clear Greco-Roman influence in drapery (heavy, folded, clinging robes), wavy hair, facial features and musculature. The Greco-Roman vocabulary was part of the region's artistic setting, and Kushan-period carvers worked in grey schist in a style reflecting classical prototypes.",
+    "confidence": "high",
+    "sources": [
+     "https://smarthistory.org/gandharan-sculpture/",
+     "https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/sseasia.pdf",
+     "https://www.britannica.com/art/Gandhara-art"
+    ],
+    "note": "Smarthistory was blocked (403) to direct fetch. The Smarthistory and Met points come from search summaries of the pages, and Britannica was likewise blocked, so confirm wording in a browser before quoting. Specific terms (toga, himation, contrapposto, Corinthian capitals, acanthus) are standard in the literature. The Oxford CARC volume 'Gandharan Art and the Classical World' is the authoritative source for them. Do not assert a direct Greek lineage. The route is through Hellenistic Bactria and Roman-period contacts, and scholars debate how."
+   },
+   {
+    "claim": "Gandharan art combines Indian and Iranian or Central Asian elements with the classical ones. Indian elements include the Buddhist subject matter itself, the ushnisha, the urna and the narrative cycle. Mathura's yaksha tradition is a parallel Indian source. Iranian and Central Asian elements include Kushan royal dress and iconography.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.britannica.com/art/Gandhara-art",
+     "https://smarthistory.org/gandharan-sculpture/"
+    ],
+    "note": "This is the general scholarly consensus, but I did not find a single page that spells out the Iranian elements. Keep the site wording general (for example 'a meeting of Indian, Iranian and Mediterranean traditions') and avoid specific claims about Iranian elements unless a source is added."
+   },
+   {
+    "claim": "Gandharan stone sculpture of the Kushan period is carved mostly in grey schist, which is often micaceous and ranges from grey to blue-grey, and occasionally in green schist. Stucco (lime plaster) modelling became widely used and survives especially in later monastic sites. Stucco figures were built over a core of wood, rope and straw, sometimes with a rough schist core. Terracotta was also used.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.carc.ox.ac.uk/XDB/DMS/9781803272337-4.pdf",
+     "https://oaj.fupress.net/index.php/ra/article/download/7349/7343/"
+    ],
+    "note": "A search summary says 'grey, and occasionally green, schist' and describes the stucco core. I did not confirm 'green phyllite' as a named material in any source. 'Green phyllite' is used in older literature. Writing 'grey and green schist (a phyllitic stone)' is the safer choice. Check the Oxford CARC volume 9781803272337-4 directly. Stucco dating is debated. Search results gave conflicting hints about whether it is mainly later (4th-5th c.) or contemporary with stone, so avoid giving a start date for stucco."
+   },
+   {
+    "claim": "Gandharan sculptures were originally painted and gilded, and only traces survive. Studies found gold leaf and pigment traces on schist, stucco and clay pieces in the Musée Guimet (Paris), the Civic Archaeological Museum of Milan and the Museum of Oriental Art in Turin. Gilding was especially important in Kushan-period sculpture and architecture.",
+    "confidence": "high",
+    "sources": [
+     "https://oaj.fupress.net/index.php/ra/issue/download/526/57",
+     "https://mdpi.com/2571-9408/5/1/28",
+     "https://oaj.fupress.net/index.php/ra/article/view/7353"
+    ],
+    "note": "Key studies: (1) Pannuzi and colleagues, Restauro Archeologico 27(1), 2019, on technique of painting and gilding across stone, stucco and clay. (2) Zaminga, Angelini, Vidale, Olivieri and Guida, preliminary note on gilding of Gandharan stone sculpture and architecture (same 2019 issue). (3) Lluveras-Tenorio et al., Heritage 5(1), 28, 2022, on Guimet pieces. (4) Claudia Ramasso on a Butkara I bracket in Turin, with possible gold leaf and slight red pigment traces. The Heritage PDF returned 403 to my direct fetch and I read these studies only through search summaries. Read the original papers before naming specific pigments. I did not find a source naming cinnabar. A Guimet relief from Shotorak has red bolus (a clay ground). Quote the museums' wording for any specific claim."
+   },
+   {
+    "claim": "A 2nd-century Gandharan head of the Buddha at the Freer Gallery, Smithsonian, is recorded as retaining traces of gold leaf over a brown ground that helped the leaf adhere. A Cleveland Museum of Art relief of the Great Miracle at Shravasti is catalogued as 'schist with traces of gold'.",
+    "confidence": "medium",
+    "sources": [
+     "https://asia.si.edu/object/F1998.299a-b/",
+     "https://www.clevelandart.org/art/1975.102"
+    ],
+    "note": "The Cleveland record I fetched directly (accession 1975.102, c. 100 CE, 'schist with traces of gold'). The Freer detail comes from a search snippet, because the Smithsonian page returned 403. Use the Freer record only after re-checking it. Both are outside Pakistan, and no published gilding analysis of Peshawar Museum pieces was found. Do not claim that Peshawar Museum objects have been analysed."
+   },
+   {
+    "claim": "Standard iconography of a standing Gandharan Buddha: the ushnisha (cranial protuberance, often covered by a hair knot in Gandhara), the urna (a mark between the brows, sometimes shown as a dot), elongated earlobes, a halo or nimbus, the right hand in abhaya mudra (gesture of reassurance, here 'approachability'), and monastic robes. The robe is the sanghati, the outer robe, which in Gandhara is draped in heavy folds that recall classical drapery.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/sseasia.pdf",
+     "https://www.metmuseum.org/art/collection/search/38820",
+     "https://smarthistory.org/how-to-recognize-the-buddha/"
+    ],
+    "note": "The Met materials say the Buddha is identified by the ushnisha, urna, elongated earlobes, halo and gesture, and that the abhaya mudra would have been held in the right hand. I read these through search summaries (the Met page returned 429). I found no source that uses the terms 'sanghati' or 'himation' for Gandharan robes. They are standard terms in the field (the Oxford CARC volume is the best place to confirm). Many Gandharan Buddhas have lost their hands, so 'would have been' phrasing is accurate."
+   },
+   {
+    "claim": "Common Gandharan narrative relief subjects include the Buddha's birth from the side of his mother Maya, the Great Departure of Prince Siddhartha, the First Sermon (Deer Park, Sarnath) and the parinirvana (death of the Buddha). The Miracle at Sravasti and the taming of a wild elephant are the two miracles most often shown.",
+    "confidence": "medium",
+    "sources": [
+     "https://sites.google.com/site/gandhaha/peshawar/gandhara-section",
+     "https://www.dawn.com/news/1391608",
+     "https://smarthistory.org/gandharan-sculpture/"
+    ],
+    "note": "The Peshawar gallery page states the Sravasti miracle and the elephant taming are the two commonly represented miracles in Gandhara art exhibited at Peshawar Museum. It is a site on Google Sites, so it is not an authoritative source, and the Dawn article I fetched concerns the National Museum, Karachi, and does not mention Peshawar at all. Birth from Maya's side, Great Departure, First Sermon and parinirvana are standard Gandharan themes, but I did not find a single page that lists them for the Peshawar collection. Verify against the Hargreaves 1930 handbook, which is public domain."
+   },
+   {
+    "claim": "The Great Miracle at Sravasti is a Gandharan subject in which the Buddha, challenged by rival teachers before King Prasenajit, performs miracles including emitting fire and water from his body and multiplying images of himself. Gandharan reliefs often show the Buddha seated on a lotus throne flanked by attendants and bodhisattvas.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.clevelandart.org/art/1975.102",
+     "https://www.worldhistory.org/image/19901/miracle-of-sravasti/",
+     "https://www.carc.ox.ac.uk/XDB/DMS/9781803272337-3(1).pdf"
+    ],
+    "note": "Cleveland describes the Buddha levitating with fire rising from his shoulders and water flowing from his feet, with kneeling monks. The 'six teachers' and King Prasenajit detail comes from a Lahore Museum stele caption in the search results. The 'multiplied images' detail is standard scholarship but I did not confirm it in any fetched source. Samar Majid's paper on the Sravasti miracle in Gandharan art (Peshawar University journal, vol. 12) looks useful, but its host server did not respond, so I could not read it."
+   },
+   {
+    "claim": "A Miracle of Sravasti relief is recorded for the Peshawar Museum, but I could not confirm a specific famous 'Great Miracle at Sravasti stele' with an accession number, findspot or date.",
+    "confidence": "low",
+    "sources": [
+     "https://www.worldhistory.org/image/19901/miracle-of-sravasti/",
+     "https://www.onmarkproductions.com/Daikokuten/index_files/vlb_images1/PDF/handbook-to-the-sculpture-of-peshawar-museum-1930-hargreaves.pdf"
+    ],
+    "note": "World History Encyclopedia describes a relief held at Peshawar Museum and dated 2nd-3rd c. CE (it may be a Wikimedia-sourced caption, so verify). A search summary said the 1930 Hargreaves handbook lists a Miracle of Sravasti as No. 1527. I could not read the PDF (it is over 10 MB) and could not verify that number or whether this is the same object. Before the site names a specific object, ask the museum for its accession number, or read Hargreaves, 'Handbook to the Sculptures in the Peshawar Museum' (1930), directly. Do not use the Cleveland relief as a Peshawar object. Cleveland dates its relief c. 100 CE, which differs from the Peshawar record."
+   },
+   {
+    "claim": "The Peshawar Museum was established in November 1907 in Victoria Hall (built in memory of Queen Victoria), and its building mixes British, Hindu, Buddhist and Mughal styles. It holds one of the largest collections of Gandharan Buddhist art.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Peshawar_Museum",
+     "https://www.thefridaytimes.com/16-Nov-2025/kanishka-s-gold-coin-kalash-effigies-gandhara-treasures-peshawar"
+    ],
+    "note": "Wikipedia gives November 1907, and a Tribune piece says 1906, so 1907 is the more widely repeated date. The 'largest collection' wording is promotional and unquantified. The 14,000-item figure is marked 'citation needed' on Wikipedia, so do not use it. Cite the Directorate's own page (kparchaeology.gkp.pk) for the founding date."
+   },
+   {
+    "claim": "The Sahri Bahlol standing Buddha in the Peshawar Museum was excavated in 1909-1910, is in grey schist, dates to the 2nd-3rd c. CE, stands about 3 m and weighs about 1.5 tonnes. One caption gives it as inventory PM-2857.",
+    "confidence": "low",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Peshawar_Museum",
+     "https://whav.aussereurop.univie.ac.at/ic/5320/?page=2"
+    ],
+    "note": "The weight and height come from Wikipedia, which cites a swissinfo article, so they are secondary. The inventory number comes from a single caption in a search summary. Confirm with the museum. The excavation was by D.B. Spooner's era at Sahri Bahlol, but I did not confirm the excavator."
+   },
+   {
+    "claim": "The Kanishka casket, a gilded bronze reliquary excavated by D.B. Spooner at Shah-ji-ki-Dheri, Peshawar in 1908-09, is held in the Peshawar Museum. Spooner's identification of the figure on the lid as Kanishka is now questioned. The casket's date is usually given as 2nd century CE, and one source gives 127 CE as Kanishka's first year.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kanishka_Casket",
+     "https://gandhari-texts.sydney.edu.au/?p=2460"
+    ],
+    "note": "Search results say the original was conserved by the British Museum, which kept a copy and sent a copy to Peshawar with the original. Some scholars have argued that what is displayed may be a copy, but I could not verify that, so confirm with the museum which object is on display. The Kanishka-era start date (127 CE) is itself a scholarly debate, so avoid stating it as fact."
+   },
+   {
+    "claim": "The famous complete Fasting Buddha (Fasting Siddhartha), found at Sikri, is in the Lahore Museum (there since 1894). It is about 33 inches tall and in grey schist. Peshawar holds only fragmentary or related emaciated figures.",
+    "confidence": "medium",
+    "sources": [
+     "https://artsandculture.google.com/asset/fasting-siddhartha/QgGcgQazjovxxg",
+     "https://www.dawn.com/news/1435775",
+     "https://tribune.com.pk/story/2357686/the-agony-before-enlightenment"
+    ],
+    "note": "The summary notes that one travel blog claims it is also shown in Peshawar. That claim is unverified. Scholars debate calling it 'Fasting Bodhisattva' or 'Fasting Siddhartha'. The 1894 date and 33-inch height come from a search summary, so check against the Lahore Museum record."
+   }
+  ],
+  "misconceptions": [
+   "The Fasting Buddha is in the Lahore Museum, not the Peshawar Museum. Peshawar has only fragmentary or related emaciated figures, and the one travel-blog claim to the contrary is unverified.",
+   "'Gandhara invented the Buddha image' is not safe. Gandhara and Mathura both produced Buddha images around the 1st century CE, and scholars still disagree about priority.",
+   "The 'Greeks made Gandharan Buddhas' idea is wrong. The images were made for Buddhist patrons using Greco-Roman techniques alongside Indian and Central Asian traditions.",
+   "Gandharan stone sculptures were not made as plain grey or blue-grey stone. They were painted and gilded, and only traces survive. Colour studies come from European museums, with no published analysis of Peshawar pieces found.",
+   "'Early Buddhist art never showed the Buddha because of a ban' is a contested old theory (Foucher). Huntington (1990) found little textual support for a prohibition, and Dehejia (1991) agreed there was no true aniconic phase.",
+   "The Kanishka casket's figure is not secure as a portrait of Kanishka. Spooner's identification is now questioned.",
+   "A Peshawar Museum 'Great Miracle at Sravasti stele' with a known accession number could not be confirmed, and the Cleveland relief should not be presented as a Peshawar piece.",
+   "Peshawar Museum was founded in November 1907 per the more widely repeated date, though a Tribune article says 1906. The 14,000-item figure is unsourced."
+  ],
+  "quotes": [
+   {
+    "text": "The Mathura-or-Gandhara question appears to be insoluble in view of the circumstantial nature of the evidence.",
+    "source": "Britannica, Indian sculpture from the 1st to 4th centuries CE (Mathura), as paraphrased by a search summary. Verify the wording before quoting.",
+    "public_domain": false
+   }
+  ],
+  "key": "art",
+  "verification": {
+   "checks": [
+    {
+     "claim": "Gandhara vs Mathura origin unresolved; both produced anthropomorphic Buddhas c. 1st c. CE; safe phrasing",
+     "verdict": "confirmed",
+     "source": "https://www.britannica.com/art/Gandhara-art (each school independently evolved its own Buddha image about the 1st c. CE); Britannica Mathura article describes the origin question as unresolved"
+    },
+    {
+     "claim": "Few Gandharan Buddha images carry dates; dating contested; many dates rest on style",
+     "verdict": "confirmed",
+     "source": "Consistent with Kushan-era chronology debate (https://iranicaonline.org/articles/kushan-03-chronology); no single refuting source found. Keep wording hedged."
+    },
+    {
+     "claim": "Bimaran casket: British Museum, standing Buddhas, early candidate; date disputed 0-15 CE (Fussman), 50-60 CE (BM), 2nd c.",
+     "verdict": "corrected",
+     "corrected_claim": "Casket is in the British Museum (found in Afghanistan, near Jalalabad, 19th c.). BM gallery dates it c. 50-60 CE. Coin evidence (Azes II coins, c. 30-10 BCE per the coin-based argument) vs Kharahostes-type coins complicates it; some scholars favour a much later (2nd c.) date on stylistic grounds. The exact Fussman range is given as 1-15 CE or 0-15 CE depending on the source: verify in Fussman/Cribb 2017 (https://zenodo.org/records/3492002/files/Cribb%202017.pdf) before quoting numbers. Also, many sources call it the earliest datable human-form Buddha, so the casket is more than a mere 'candidate'.",
+     "source": "https://en.wikipedia.org/wiki/Bimaran_casket ; https://zenodo.org/records/3492002/files/Cribb%202017.pdf"
+    },
+    {
+     "claim": "Aniconic phase theory c. 3rd c. BCE-1st c. CE, symbols listed, formulated by Foucher, standard for about a century",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Aniconism_in_Buddhism (pointer); Huntington 1990 text https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-ADM/huntin.htm. Note: Foucher is the usual attribution; Amaravati is a slightly later site (c. 2nd c. BCE-3rd c. CE) so treat as example only."
+    },
+    {
+     "claim": "Huntington (1990) and Dehejia (1991) critique of aniconism",
+     "verdict": "confirmed",
+     "source": "Huntington, Art Journal 49(4):401-408; Dehejia, Ars Orientalis 21:45-66 (JSTOR 4629413). Bibliographic details confirmed; detailed arguments only checked via secondary summaries (https://buddhistdoor.net/?p=26092, ?p=26044)."
+    },
+    {
+     "claim": "Greco-Roman influence in Gandharan drapery, hair, features, musculature; Kushan-period grey schist",
+     "verdict": "confirmed",
+     "source": "https://www.britannica.com/art/Gandhara-art ; Oxford CARC Gandharan Art and the Classical World https://www.carc.ox.ac.uk/XDB/DMS/Gandharan Art and the Classical World e-book.pdf. Not independently re-tested in detail; widely accepted."
+    },
+    {
+     "claim": "Gandharan art combines Indian, Iranian/Central Asian and classical elements (ushnisha, urna, yaksha tradition, Kushan royal dress)",
+     "verdict": "confirmed",
+     "source": "https://www.britannica.com/art/Gandhara-art (general); specifics not individually re-verified, treat the Mathura yaksha link as scholarly interpretation, not fact."
+    },
+    {
+     "claim": "Materials: grey/blue-grey (micaceous) schist, occasional green schist, stucco later, terracotta",
+     "verdict": "confirmed",
+     "source": "https://www.britannica.com/art/Gandhara-art ; Peshawar Museum/KP Archaeology page https://kparchaeology.gkp.pk/peshawar-museum/ (context). Detail about stucco core of wood/rope/straw not independently verified: mark medium."
+    },
+    {
+     "claim": "Sculptures originally painted/gilded; Guimet, Milan, Turin studies found traces",
+     "verdict": "confirmed",
+     "source": "Pannuzi & Lazio, 'Polychromy and gilding in the Gandharan sculptures...' Restauro Archeologico 27(1), 2019 https://oaj.fupress.net/index.php/ra/article/download/7355/7346/ . One caveat: some Turin gilding is a questioned identification ('gold leaf?'). Author attribution of related papers unresolved; cite by journal and title only."
+    },
+    {
+     "claim": "Freer 2nd-c. Buddha head retains gold leaf over brown ground; Cleveland relief 'schist with traces of gold'",
+     "verdict": "confirmed",
+     "source": "Freer F1998.299a-b https://asia.si.edu/object/F1998.299a-b/ (2nd c., schist with traces of gold leaf; brown surface is a ground; provenance Pakistan or Afghanistan); Cleveland 1975.102 https://www.clevelandart.org/art/1975.102 (c. 100 CE, schist with traces of gold, early Kushan period). Note Cleveland dates it c. 100 CE while the claim implies none; Freer origin is 'Pakistan or Afghanistan', not firmly Gandhara-Pakistan."
+    },
+    {
+     "claim": "Standard iconography of standing Gandharan Buddha (ushnisha, urna, elongated earlobes, halo, abhaya mudra, sanghati)",
+     "verdict": "confirmed",
+     "source": "https://www.britannica.com/art/Gandhara-art ; Freer/Cleveland catalogue entries. Standard iconographic descriptions; abhaya mudra is the most common but not universal."
+    },
+    {
+     "claim": "Common narrative subjects: birth from Maya's side, Great Departure, First Sermon, parinirvana; Sravasti miracle and elephant taming most shown",
+     "verdict": "corrected",
+     "corrected_claim": "The first four subjects are indeed common. The statement that the Sravasti miracle and the taming of the wild elephant (Nalagiri) are 'the two miracles most often shown' is not supported by a source I found; say 'among the commonly depicted miracles' instead. Also note that the Buddha emerges from Maya's right side in the texts, and 'First Sermon' scenes are located at the Deer Park, Sarnath.",
+     "source": "https://www.britannica.com/art/Gandhara-art ; Cleveland 1975.102 https://www.clevelandart.org/art/1975.102"
+    },
+    {
+     "claim": "Great Miracle at Sravasti: Buddha challenged by rival teachers before King Prasenajit; fire and water, multiplication; lotus throne with attendants",
+     "verdict": "confirmed",
+     "source": "https://www.clevelandart.org/art/1975.102 ; Lahore Museum also holds a Sravasti miracle stele. Prasenajit as the king is the standard textual account. Detail on flanking attendants varies by relief."
+    },
+    {
+     "claim": "Peshawar Museum established Nov 1907 in Victoria Hall; mix of British, Hindu, Buddhist, Mughal styles; one of largest Gandharan collections",
+     "verdict": "corrected",
+     "corrected_claim": "Established November 1907; main Victoria Memorial Hall built 1906-07 in memory of Queen Victoria (other sources say 1905, so say 'built c. 1905-07'). The KP Archaeology Directorate describes the style as 'an amalgamation of British and Mughal architectures' (two storeys, four cupolas); side halls added 1969-70, upper storey 1974-75. The 'Hindu and Buddhist' styles claim appears on Wikipedia/secondary sources but not on the official page, so attribute it carefully. 'Largest Gandharan collection in the world' is repeated by Lonely Planet and Wikipedia but is contested (Lahore Museum makes a similar claim). Use 'one of the largest'. The ~14,000-object figure is unverified (citation needed on Wikipedia).",
+     "source": "https://kparchaeology.gkp.pk/peshawar-museum/ ; https://en.wikipedia.org/wiki/Peshawar_Museum ; https://www.dawn.com/news/1435775"
+    },
+    {
+     "claim": "Kanishka casket: gilded bronze, excavated by Spooner at Shah-ji-ki-Dheri 1908-09, in Peshawar Museum; identification questioned; 2nd c. CE; 127 CE as Kanishka's first year",
+     "verdict": "corrected",
+     "corrected_claim": "Excavated by Spooner at Shah-ji-ki-Dheri, 1908-09 season (published in ASI Annual Report 1908-09; some sources say 1908, others 1909). Held in the Peshawar Museum per most accounts, but its status vs. the British Museum copy is disputed by some scholars (some argue both are copies), so check with the museum before claiming 'the original'. Spooner's identification of the stupa as Kanishka's has been tempered by later studies. Kanishka's first year is c. 127/8 CE per Falk (2001, 2004), widely adopted but not conclusively proven; say 'c. 127 CE (Falk), still debated'. The casket is dated by its inscription to Kanishka's regnal year 1 (so 2nd c. CE on that chronology). Note that the Sydney Gandhari database lists date as unknown, reflecting an inscription reading issue.",
+     "source": "https://en.wikipedia.org/wiki/Kanishka_casket ; https://iranicaonline.org/articles/kushan-03-chronology ; https://gandhari-texts.sydney.edu.au/edition/gilded-bronze-reliquary-casket-shah-ji-ki-%e1%b8%8dheri-peshawar/ ; https://zenodo.org/records/3492002/files/Cribb%202017.pdf"
+    },
+    {
+     "claim": "Fasting Buddha from Sikri is in Lahore Museum since 1894, c. 33 inches, grey schist; Peshawar holds only fragmentary/related figures",
+     "verdict": "corrected",
+     "corrected_claim": "Lahore Museum holds the Fasting Buddha (Fasting Siddhartha); several sources give acquisition/excavation at Sikri by Col. H.A. Dean in 1894 (donated to the museum 1894). Google Arts & Culture and Connecticut College records give W 21 in, H 33 in, D 10 in as museum-taken measurements. Caution: the Lahore Museum website lists a Sikri piece at 33 x 46 x 5 cm, a different object or a units error, and some sources call the statue Jamalgarhi-type or ascribe it to Sikri variously; many scholars also say it was found at Sikri, near Rawalpindi/Taxila region, so cite 'Sikri' with the 1894 date. The Peshawar-fragment claim is weakly supported (only a BBC Urdu photo caption describes remains of another fasting Buddha at Peshawar); mark low confidence and drop unless the museum confirms.",
+     "source": "https://artsandculture.google.com/asset/fasting-siddhartha/QgGcgQazjovxxg ; https://diluo.digital.conncoll.edu/Asianart/?p=1350 ; https://lahoremuseum.punjab.gov.pk/"
+    },
+    {
+     "claim": "QUOTE: 'The Mathura-or-Gandhara question appears to be insoluble in view of the circumstantial nature of the evidence.' (Britannica)",
+     "verdict": "unsupported",
+     "corrected_claim": "I could not retrieve the Britannica page (HTTP 403), so the exact wording is unverified. Search summaries only paraphrase: the passage is on the Mathura page, saying the debate appears insoluble given the circumstantial nature of the evidence. The Britannica Gandhara page says each school independently evolved its Buddha image about the 1st c. CE. Do not put the sentence in quotation marks; paraphrase instead. If a quote is wanted, copy a short fragment (under 15 words) directly from the live page after checking.",
+     "source": "https://www.britannica.com/art/South-Asian-arts/Indian-sculpture-from-the-1st-to-4th-centuries-ce-Mathura ; https://www.britannica.com/art/Gandhara-art"
+    }
+   ]
+  }
+ },
+ {
+  "topic": "Gandhara timeline, Chinese pilgrim accounts of the Kanishka stupa, and the antiquity of Peshawar (Gor Khuttree)",
+  "facts": [
+   {
+    "claim": "Gandara (Gandhara) appears as one of the lands of Darius I in the Old Persian Behistun inscription (DB), which lists 23 lands; Gandhara is also in later lists (DPe, DSe, Naqsh-i-Rustam). The list is dated to c. 520-518/510 BCE, so it is safe to say 'by c. 518 BCE' and not 'a satrapy founded in exactly 518 BCE'.",
+    "confidence": "high",
+    "sources": [
+     "https://www.livius.org/articles/person/darius-the-great/sources/four-achaemenid-empire-lists/",
+     "https://en.wikipedia.org/wiki/Gandh%C4%81ra"
+    ],
+    "note": "The popular claim of a satrapy 'established in 518 BCE with its capital at Pushkalavati' comes from Wikipedia. I did not find a primary source for the exact year or for the capital. Treat 'Pushkalavati as satrapal capital' as medium-low. Persian conquest under Cyrus (from c. 535 BCE) is debated."
+   },
+   {
+    "claim": "Achaemenid Gandhara is linked to the introduction of administration and the Kharosthi script (an Aramaic-derived script) to the region; Kharosthi was used by Ashoka in his north-western edicts.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gandh%C4%81ra",
+     "https://en.wikipedia.org/wiki/Major_Rock_Edicts"
+    ],
+    "note": "The Aramaic-to-Kharosthi derivation is the mainstream view, but the date and place of its creation are debated. Verify with Salomon, Indian Epigraphy (1998) before stating it as fact."
+   },
+   {
+    "claim": "Alexander campaigned in the region in 327-326 BCE. Perdiccas and Hephaestion led a force through the Khyber Pass to the Indus and took the town of Peucelaotis (Greek form of Pushkalavati, modern Charsadda). The Macedonian armies joined near Hund in spring 326 BCE, where a bridge had been built over the Indus.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.livius.org/articles/person/alexander-the-great/alexander-2.13/",
+     "https://en.wikipedia.org/wiki/Gandh%C4%81ra"
+    ],
+    "note": "Livius says Peucelaotis was 'occupied'. The 30-day siege and the death of the ruler Astes are from Arrian (Anabasis 4.22), which I did not read directly. The reigning king is Astes/Hasti of the Astakenoi. Do not call it a famous siege by Alexander himself. It was led by Hephaestion."
+   },
+   {
+    "claim": "The Indus crossing at Hund is the better-supported answer. Hund (ancient Ohind/Embolima in some sources) is the standard identification, and the Macedonian bridge was built there. 'Udabhandapura' is the Sanskrit/Sahi-period name of Hund. I found no source tying the name Udabhandapura to Alexander's campaign.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.livius.org/articles/person/alexander-the-great/alexander-2.13/"
+    ],
+    "note": "Use 'near Hund'. Do not say Udabhandapura in Alexander context. The Hund bridge identification itself is conventional but not directly attested by Arrian by name. Check Arrian 5.3 and Eggermont or Bosworth."
+   },
+   {
+    "claim": "Ashoka (r. c. 269-233 BCE per the common chronology) left Major Rock Edicts in Kharosthi script and Prakrit at Shahbazgarhi (Mardan district) and Mansehra (Hazara). These are the only Ashokan edicts in Kharosthi. Shahbazgarhi is on the Peshawar-valley side, close to Pushkalavati and Peshawar.",
+    "confidence": "high",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Major_Rock_Edicts",
+     "https://en.wikipedia.org/wiki/Mansehra_Rock_Edicts",
+     "https://doam.gov.pk/public/heritage-sites/363"
+    ],
+    "note": "Ashoka's regnal years are conventionally c. 268-232 or 269-233 BCE. State it as 'mid-3rd century BCE'. The fuller edition is Hultzsch, Inscriptions of Asoka (1925)."
+   },
+   {
+    "claim": "Gandhara passed to the Mauryas (traditionally dated c. 321 BCE onward) and then, after Mauryan decline, to the Greco-Bactrians and Indo-Greeks. Menander I is usually dated to about 155-130 BCE. Indo-Greek rule covers the 2nd-1st centuries BCE.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gandh%C4%81ra"
+    ],
+    "note": "Dates for Indo-Greek kings are approximate and contested. A scholarly source such as Bopearachchi or Senior's numismatic works would be best. Use 'c. 180 BCE to c. 10 CE for Indo-Greek kingdoms in the north-west' for safety."
+   },
+   {
+    "claim": "Indo-Scythian rule in Gandhara began with Maues, c. 80 BCE, and continued under Azes I, c. 55 BCE onward. Indo-Parthian rule under Gondophares followed in the 1st century CE (Gondophares reign usually given c. 19-46 CE), until the Kushans took over.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gandh%C4%81ra"
+    ],
+    "note": "Years are model-dependent. The Azes era is debated (the Azes era start is sometimes put at 47/46 BCE). Present as 'c.'. The Wikipedia page gives 78 CE for the Kushan takeover, which conflicts with the Falk-based 127 CE reign start for Kanishka. It refers to Kujula Kadphises-era control. Avoid the 78 CE figure."
+   },
+   {
+    "claim": "Harry Falk (2001, 2004) placed the start of the Kanishka era (Year 1 of Kanishka I) in 127/128 CE, replacing the older Saka-era 78 CE theory. Kanishka's reign is therefore c. 127 to c. 150 CE. Kanishka's grandfather was Vima Taktu.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kanishka",
+     "https://www.iranicaonline.org/?p=11005",
+     "https://ar.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_II%20silk%20road_the%20kushans.pdf"
+    ],
+    "note": "127 CE is now the commonly cited date but is not universally accepted. Best phrasing: 'c. 127 CE (Falk)'. I did not open Falk's own paper (Silk Road Art and Archaeology 7, 2001). Vima Taktu as grandfather is from the Rabatak inscription (Sims-Williams and Cribb)."
+   },
+   {
+    "claim": "Purushapura (Peshawar) served as a Kushan capital under Kanishka, with Mathura as another main centre and Begram/Kapisa as a summer capital. Kanishka's Peshawar stupa is a headline monument of his reign.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gandh%C4%81ra",
+     "https://en.wikipedia.org/wiki/Kanishka_Stupa"
+    ],
+    "note": "The identification of Peshawar as the 'capital' is traditional (also from Chinese sources). Kushan administration likely had several centres, so 'a capital' is safer than 'the capital'."
+   },
+   {
+    "claim": "Gandharan Buddhist art flourished under the Kushans, with the main period from the 1st to 3rd centuries CE and continuing, especially in stucco, to the 5th century CE. Dating of the earliest Buddha images is debated.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gandh%C4%81ra"
+    ],
+    "note": "The user brief says '1st-5th c CE peak'. It is more accurate to say 'flourished from the 1st century CE, with the high Kushan phase 2nd-3rd c., and late stucco work to the 5th c.'. Scholars still debate whether the first Buddha images came from Gandhara or Mathura. This should be flagged as an open scholarly question, not settled."
+   },
+   {
+    "claim": "Gandhara declined in the 5th-6th centuries CE with Alchon/Hephthalite (White Hun) incursions. Mihirakula (c. 500-530) is traditionally charged with destroying monasteries. Song Yun (c. 520) described Gandhara as under Ye-tha (Hephthalite) rule. Xuanzang (c. 630) found monasteries deserted and Buddhism in decline.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gandh%C4%81ra",
+     "https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-ENG/mar.htm",
+     "https://hasp.ub.uni-heidelberg.de/catalog/view/1163/2001/101722"
+    ],
+    "note": "Wikipedia attributes the destruction to the Alchon Huns; some older texts say Hephthalites. The terms are debated (Alchon vs Hephthalite). Xuanzang's own Gandhara chapter confirms the ruin of the stupa and monasteries. Mihirakula's 'thousand monasteries' claim comes from Kalhana and later tradition and is not firmly dated."
+   },
+   {
+    "claim": "Faxian (Fa-hian) passed through Peshawar (Fo-lou-sha) c. 400 CE, in Legge's translation: the king's tope was 'more than four hundred cubits high, and adorned with layers of all the precious substances.' Legge's text has no 'highest tower' line in its translation, though another translation reports 'the highest of the towers in Jambudvipa.'",
+    "confidence": "high",
+    "sources": [
+     "https://www.gutenberg.org/ebooks/64535",
+     "https://www.gutenberg.org/cache/epub/64535/pg64535-images.html"
+    ],
+    "note": "Quote: 'more than four hundred cubits high, and adorned with layers of all the precious substances.' (Legge, A Record of Buddhistic Kingdoms, 1886, ch. XII 'Purushapura, or Peshawar'; I could confirm the chapter but not the page number.) Legge's text and footnotes say the king was 'perhaps Kanishka himself', so the Kanishka name is an editorial identification. Also quotable: 'not one comparable to this in solemn beauty and majestic grandeur'. The 'highest of the towers in Jambudvipa' wording comes from a separate translation that I could not identify. Do not attribute it to Legge."
+   },
+   {
+    "claim": "Song Yun (c. 520 CE) visited the great tower at Gandhara. A secondary source (Wikipedia) quotes him as 'Altogether the height from the ground was 700 feet' and says the tower was struck by lightning at least three times, then rebuilt.",
+    "confidence": "low",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kanishka_Stupa",
+     "https://hasp.ub.uni-heidelberg.de/catalog/view/1163/2001/101722"
+    ],
+    "note": "I could not reach Beal's or Chavannes' own translation of Song Yun. The 700 ft quote and the lightning detail are second-hand. The best primary check is Chavannes, 'Voyage de Song Yun', BEFEO 1908, and Beal's 'Si-Yu-Ki' vol. 1 (1884), introduction. Do not put the 700 ft figure on the website until checked."
+   },
+   {
+    "claim": "Xuanzang (c. 630 CE), in Beal's 1884 translation (Chapter 21, Country of Kien-t'o-lo/Gandhara), says the stupa reached '400 feet' with a base circumference of 'a li and a half', and gives the stages as 'five, each 150 feet in height'. He says it would be destroyed by fire and rebuilt seven times, and that it had already been rebuilt three times. When he visited it had 'just been destroyed by a fire calamity', and restoration was incomplete.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.wisdomlib.org/south-asia/book/buddhist-records-of-the-western-world-xuanzang/d/doc220201.html",
+     "https://archive.org/stream/siyukibuddhistr01bealgoog/siyukibuddhistr01bealgoog_djvu.txt"
+    ],
+    "note": "These figures come from a WebFetch summary of the wisdomlib text, not from a page scan. Beal's footnote says the numbers do not add up. Volume 1, Book II (Gandhara), page numbers were not available, so check the exact wording and page in the scanned book before quoting. Do not state a 'tallest in the world' claim for Xuanzang. He gives a figure only."
+   },
+   {
+    "claim": "Xuanzang records a prophecy: the Buddha told Ananda that 400 years after his death a king named Kanishka would build a stupa over relics near that spot. The king placed 'a peck of the sariras of Tathagata' in the middle.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.wisdomlib.org/south-asia/book/buddhist-records-of-the-western-world-xuanzang/d/doc220201.html"
+    ],
+    "note": "This is a legend recorded by Xuanzang. It is not historical evidence. The 400-year prophecy and the shepherd-boy legend of the miniature stupa that emerged beside the great stupa are narrative traditions."
+   },
+   {
+    "claim": "The stupa base was rediscovered at Shah-ji-ki-Dheri, east of Peshawar's Ganj Gate, by D. B. Spooner (ASI) in 1908-09. The relic casket found there (the 'Kanishka casket') is in the Peshawar Museum. The casket is 18 cm tall. The base diameter has been estimated at about 286 ft (87 m).",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kanishka_Casket",
+     "https://en.wikipedia.org/wiki/Shaji-ki-Dheri",
+     "https://gandhari-texts.sydney.edu.au/edition/gilded-bronze-reliquary-casket-shah-ji-ki-%e1%b8%8dheri-peshawar/"
+    ],
+    "note": "The Sydney Gandhari entry says later studies have 'tempered' Spooner's argument and that the casket may have been deposited after Kanishka's time. Present the Shah-ji-ki-Dheri identification as strong but not certain. The casket's current location is listed as Peshawar Museum (check the museum for current status). The casket is gilded copper/bronze. Some sources wrongly say rock crystal. Wikipedia says the base diameter is 286 ft; verify from Spooner's 1908-09 ASI Annual Report."
+   },
+   {
+    "claim": "Peshawar is called one of the oldest continuously inhabited cities in South Asia. Gor Khuttree excavations (F. A. Durrani, University of Peshawar, 1992-2000; later large-scale dig from 2002 under Ihsan Ali) found the earliest levels with Mauryan-period material (4th c. BCE), reached 48.5 ft depth without reaching virgin soil, and found some Achaemenid-style material. Press reports give c. 300 BCE or 'about 2,300 years of history in 8.5 m'.",
+    "confidence": "low",
+    "sources": [
+     "https://www.world-archaeology.com/features/peshawar-gor-khuttree/",
+     "https://tribune.com.pk/story/186029/entertainment",
+     "https://www.dawn.com/news/155494/fourth-phase-of-excavation-starts-at-gor-khuttree"
+    ],
+    "note": "Sources conflict: World Archaeology says the Mauryan 4th c. BCE; Tribune c. 300 BCE; Dawn (2005) says earlier work by A. H. Dani traced remains to the Achaemenid period ('600 BC'), and that the later dig found Kushan material at 23 ft. Arab News gives 2nd-3rd c. BCE. These are press reports. I did not find the excavation reports (Durrani, 'Excavations at Gor Khuttree', Ancient Pakistan, or Ihsan Ali's reports). Say 'at least c. 4th-3rd century BCE in excavated deposits, with earlier layers not reached' and cite the excavator. The idea of a 3rd-millennium BCE Indus city beneath is speculation."
+   }
+  ],
+  "misconceptions": [
+   "The Fasting Buddha (Gandhara) is in Lahore Museum, not Peshawar Museum.",
+   "The Kanishka stupa has not 'survived': only its base was found at Shah-ji-ki-Dheri in 1908-09, and the 'Kanishka casket' was found there. The stupa was already ruined when Xuanzang saw it (c. 630 CE).",
+   "Legge's Faxian does not name 'Kanishka' in the text; the identification is an editorial note ('perhaps Kanishka himself'). Beal's Xuanzang does name Kanishka.",
+   "The 78 CE (Saka era) date for Kanishka's accession is outdated; Falk's 127 CE is now commonly used but is not universal consensus.",
+   "'Udabhandapura' is the old name of Hund (Sahi period). It is not a documented Alexander-era name. Use 'near Hund' for the Indus crossing.",
+   "The siege of Pushkalavati (Peucelaotis) was carried out by Hephaestion and Perdiccas, not Alexander in person.",
+   "The Gandhara satrapy 'founded in 518 BCE with Pushkalavati as capital' is a Wikipedia-level claim without a clear primary source. The Behistun list shows Gandhara in Darius's empire, not an exact founding year.",
+   "Pilgrim heights are legends in different units (cubits in Legge's Faxian, feet in Beal's Xuanzang, and Chinese units in Song Yun): do not present 400, 470, 560 or 700 ft as measurements; modern estimates are about 400 ft (120 m) and are uncertain.",
+   "Peshawar's 'oldest living city' claim rests on excavated deposits of about 2,300 years; claims of 2,500 or 3,000+ years are not demonstrated."
+  ],
+  "quotes": [
+   {
+    "text": "more than four hundred cubits high, and adorned with layers of all the precious substances",
+    "source": "Faxian, A Record of Buddhistic Kingdoms, tr. James Legge (1886), ch. XII, Purushapura or Peshawar (page number not confirmed)",
+    "public_domain": true
+   },
+   {
+    "text": "not one comparable to this in solemn beauty and majestic grandeur",
+    "source": "Faxian, tr. James Legge (1886), ch. XII (page number not confirmed)",
+    "public_domain": true
+   },
+   {
+    "text": "Four hundred years after my departure from the world",
+    "source": "Xuanzang, Buddhist Records of the Western World, tr. Samuel Beal (1884), vol. 1, Book II, 'Kien-t'o-lo' (Gandhara); wisdomlib Ch. 21 (page number not confirmed)",
+    "public_domain": true
+   },
+   {
+    "text": "just been destroyed by a fire calamity",
+    "source": "Xuanzang, tr. Beal (1884), Gandhara chapter; wording from wisdomlib summary, verify against the printed page",
+    "public_domain": true
+   }
+  ],
+  "key": "history",
+  "verification": {
+   "checks": [
+    {
+     "claim": "Gandara in Behistun (DB), 23 lands; also later lists; dated c.520-518, say 'by c.518 BCE'.",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Behistun_Inscription (23 lands; Gandara 19th in list). Did not independently verify DPe/DSe/NR lists or the 520-518 dating; check Livius/Encyclopaedia Iranica. Cautious wording ('by c.518 BCE') is appropriate."
+    },
+    {
+     "claim": "Achaemenid Gandhara linked to Kharosthi (Aramaic-derived); used by Ashoka in NW edicts.",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Major_Rock_Edicts (Kharosthi at Shahbazgarhi, Mansehra). Aramaic derivation is mainstream; the Achaemenid link is a standard but inferential hypothesis, so phrase as 'probably developed under Achaemenid administration'."
+    },
+    {
+     "claim": "Alexander 327-326 BCE; Perdiccas and Hephaestion via Khyber to Indus, took Peucelaotis (Pushkalavati, Charsadda); armies joined near Hund spring 326 with bridge.",
+     "verdict": "confirmed",
+     "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-2.13/ and https://en.wikipedia.com/wiki/Cophen_Campaign (my search confirmed the route, Peucelaotis, bridge at Hund, April/May 326). The Charsadda equation is standard but I did not see it in these results; Arrian was not checked directly."
+    },
+    {
+     "claim": "Hund (Ohind/Embolima) is the bridge site; Udabhandapura is the Sahi-period name; no source ties Udabhandapura to Alexander.",
+     "verdict": "corrected",
+     "corrected_claim": "Hund is the standard identification of the Indus crossing, and Udabhandapura is the later Sanskrit/Sahi-period name of the same place. Some modern secondary sources do say 'Ohind (Udabhandapura)' when narrating Alexander's crossing, but that is just a modern equation of the place, not a name used in Alexander-era sources. Use 'Hund (ancient Ohind, later Udabhandapura)'.",
+     "source": "https://en.wikipedia.com/wiki/Cophen_Campaign"
+    },
+    {
+     "claim": "Ashoka r. c.269-233 BCE; Major Rock Edicts in Kharosthi/Prakrit at Shahbazgarhi (Mardan) and Mansehra (Hazara); the only Kharosthi Ashokan edicts; Shahbazgarhi near Pushkalavati/Peshawar.",
+     "verdict": "corrected",
+     "corrected_claim": "Common reign dates are c.268-232 BCE (some sources 269-233); say 'c. 268-232 BCE'. Shahbazgarhi and Mansehra are the two Kharosthi sets of the Major Rock Edicts (Edicts 1-14 at both). 'Only Kharosthi edicts' is safe for the Major Rock Edicts; avoid blanket claim about all Ashokan inscriptions. Shahbazgarhi is in Mardan district, roughly 60-70 km from Peshawar (not 'close' - say 'in the Peshawar valley region').",
+     "source": "https://en.wikipedia.org/wiki/Major_Rock_Edicts"
+    },
+    {
+     "claim": "Gandhara to Mauryas (c.321 BCE onward), then Greco-Bactrians and Indo-Greeks; Menander I c.155-130 BCE; Indo-Greek rule 2nd-1st c. BCE.",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Menander_I (c.165/155-130 BCE; Indo-Greek kingdom ends c.10 CE). Safe wording: 'Menander I, c.155-130 BCE'. Mauryan 321 BCE not independently checked; Gandhara coming under Mauryan control is usually placed under Chandragupta/Seleucid treaty c.305 BCE."
+    },
+    {
+     "claim": "Maues c.80 BCE; Azes I c.55 BCE; Gondophares c.19-46 CE; Kushans followed.",
+     "verdict": "corrected",
+     "corrected_claim": "Maues is usually dated c.85-60 BCE (earlier than c.80). Azes I dates are disputed (c.60/57-? BCE in some chronologies; Senior places Azes much earlier and only one Azes). Gondophares c.19-46 CE is the common (Wikipedia) dating, but Senior's chronology puts him c.20-10 BCE. Kushan absorption of the northern Indo-Parthian lands began from the mid/second half of 1st c. CE under Kujula Kadphises. For public text say 'Indo-Scythian rule from about the later 1st century BCE; Indo-Parthian in the early-mid 1st century CE (dates debated)'.",
+     "source": "https://en.wikipedia.org/wiki/Indo-Scythians ; https://en.wikipedia.org/wiki/Indo-Parthian_Kingdom"
+    },
+    {
+     "claim": "Falk (2001, 2004) placed Kanishka era start at 127/128 CE; reign c.127-c.150; grandfather Vima Taktu.",
+     "verdict": "confirmed",
+     "source": "https://iranicaonline.org/articles/kushan-03-chronology (as summarised in search: Falk 2001/2004 convincingly 127/8 CE) ; https://en.wikipedia.org/wiki/Kanishka (c.127-150 CE); Rabatak inscription gives Vima Taktu as grandfather. Falk 2001 is Silk Road Art and Archaeology 7, pp.121-136. Note: this is the leading but not universally accepted date; say 'now widely accepted'. The 150 CE end is approximate."
+    },
+    {
+     "claim": "Purushapura (Peshawar) a Kushan capital under Kanishka, Mathura another centre, Begram/Kapisa summer capital; Peshawar stupa headline monument.",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Kanishka (Purushapura main capital, Mathura major centre; stupa at Peshawar). 'Summer capital at Begram/Kapisa' not verified in my fetches (Xuanzang places a Kanishka winter/summer residence story at Kapisa); mark that part medium."
+    },
+    {
+     "claim": "Gandharan art flourished under Kushans, main period 1st-3rd c. CE, stucco continuing to 5th c.; earliest Buddha image dating debated.",
+     "verdict": "corrected",
+     "corrected_claim": "Peak under the Kushans is usually 1st-3rd c. CE, but sources differ: one summary puts the zenith at 3rd-5th c. CE (largely stucco/Late Gandharan), and stucco continues to the 5th c. The earliest datable human-form Buddha is debated (e.g., Bimaran casket c.30-10 BCE is contested; established by 1st c. CE). Keep the 'debated' wording.",
+     "source": "https://en.wikipedia.org/wiki/Art_of_Gandhara"
+    },
+    {
+     "claim": "Gandhara decline 5th-6th c. with Alchon/Hephthalite incursions; Mihirakula c.500-530 traditionally charged with destroying monasteries; Song Yun c.520 found Ye-tha rule; Xuanzang c.630 found monasteries deserted.",
+     "verdict": "corrected",
+     "corrected_claim": "Mihirakula's reign is given as c.515-540/542 (not 500-530). The destruction charge comes from Xuanzang's second-hand account (1,600 stupas and monasteries) and is doubted by scholars (Kuwayama calls it conjecture; Neelis finds no negative effect on monastic growth). Song Yun in 520 CE found Gandhara conquered by the Ye-thas (Ephthalites) under a king (Lae-lih in Beal's rendering) who did not believe in Buddhism. Xuanzang c.630 reports deserted monasteries and decline. Present the destruction as tradition, not established fact.",
+     "source": "https://en.wikipedia.org/wiki/Mihirakula ; https://www.wisdomlib.org/south-asia/book/buddhist-records-of-the-western-world-xuanzang/d/doc220142.html"
+    },
+    {
+     "claim": "Faxian c.400 CE, Legge: 'more than four hundred cubits high, and adorned with layers of all the precious substances'; no 'highest tower' in Legge, but another translation has it.",
+     "verdict": "corrected",
+     "corrected_claim": "Legge text (Gutenberg #64535, ch. XII): 'which was more than four hundred cubits high, and adorned with layers of all the precious substances' - confirmed verbatim. Legge also has 'the finest tope in Jambudvipa' (not 'highest'); 'highest of the towers in Jambudvipa' is from Beal's 1869/1884 rendering (wisdomlib: 40 chang and more). Faxian's journey is dated c.399-412/414 CE; he reached Peshawar around 402-403, so 'c.400 CE' is acceptable. Legge's 'cubits' versus Beal's 'chang' means unit figures differ; do not convert to feet.",
+     "source": "https://gutenberg.org/cache/epub/64535/pg64535-images.html ; https://www.wisdomlib.org/south-asia/book/the-travels-of-fa-hian/d/doc220112.html"
+    },
+    {
+     "claim": "Xuanzang in Beal 1884, Gandhara: 400 feet, base circumference a li and a half, five stages each 150 feet, destroyed by fire and rebuilt seven times, already rebuilt three times, had just been destroyed by a fire calamity, restoration incomplete.",
+     "verdict": "corrected",
+     "corrected_claim": "Wording confirmed in Beal (wisdomlib ch.21; archive.org Vol. I pp.99-103): the stupa 'reached 400 feet', base 'a li and a half', 'The storeys having reached to five, each 150 feet in height' (Beal says 'storeys', not 'stages'; and 5 x 150 does not equal 400, so the two numbers are internally inconsistent in Beal's text - do not combine them). The 'seven times burnt down and seven times rebuilt' is a prophecy, not a count of events; Xuanzang's informants said it had already been destroyed and restored three times; on his arrival it 'had just been destroyed by a fire calamity' and restoration was 'not yet complete'.",
+     "source": "https://www.wisdomlib.org/south-asia/book/buddhist-records-of-the-western-world-xuanzang/d/doc220201.html ; https://archive.org/stream/siyukibuddhistr01bealgoog/siyukibuddhistr01bealgoog_djvu.txt"
+    },
+    {
+     "claim": "Xuanzang prophecy: Buddha told Ananda that 400 years after his death a king Kanishka would build a stupa; king placed 'a peck of the sariras of Tathagata' in the middle.",
+     "verdict": "confirmed",
+     "source": "https://www.wisdomlib.org/south-asia/book/buddhist-records-of-the-western-world-xuanzang/d/doc220201.html (Beal: 'Four hundred years after my departure from the world, there will be a king ... called Kaniska'; 'a peck of the sariras'). Printed pages roughly 99-100 in Beal vol. 1 per archive.org scan. Note: Faxian/Legge has the prophecy as 'After my pari-nirvana' and Song Yun says 'three hundred years' - sources differ."
+    },
+    {
+     "claim": "Stupa base rediscovered at Shah-ji-ki-Dheri east of Ganj Gate by Spooner (ASI) 1908-09; casket in Peshawar Museum, 18 cm tall; base diameter about 286 ft (87 m).",
+     "verdict": "corrected",
+     "corrected_claim": "Spooner excavated Shah-ji-ki-Dheri for the ASI in 1908-09 (report ASI Annual Report 1908-09, p.49 ff.); site lies outside Peshawar's Gunj Gate (Akhunabad). Casket is gilded bronze/copper, 18 cm high x 12.7 cm diameter (lid and base), in Peshawar Museum (a copy in the British Museum; the relics are in Mandalay). The 286 ft (87 m) diameter appears only in a Wikipedia/secondary summary; I could not confirm it in Spooner or other primary reports - mark unsupported/medium. Other published figures include a plinth about 175 ft wide, so do not state a diameter without checking Spooner's report. Attribution of the casket to Kanishka himself is questioned: the inscription names Kanishka's vihara at Kanishkapura, and some scholars date the deposit to Huvishka's reign; Wikipedia says 'year 1 of Kanishka' but the Sydney Gandhari edition says no year is preserved. Say 'the casket from the Kanishka stupa', not 'Kanishka's casket' without caveat.",
+     "source": "https://gandhari-texts.sydney.edu.au/edition/gilded-bronze-reliquary-casket-shah-ji-ki-%e1%b8%8dheri-peshawar/ ; https://en.wikipedia.org/wiki/Kanishka_Stupa ; https://en.wikipedia.org/wiki/Kanishka_casket"
+    },
+    {
+     "claim": "QUOTE: 'more than four hundred cubits high, and adorned with layers of all the precious substances' (Legge 1886, ch. XII)",
+     "verdict": "confirmed",
+     "source": "https://gutenberg.org/cache/epub/64535/pg64535-images.html - chapter XII, listed in the table of contents at p.33; no printed page for the sentence itself was visible, so cite 'ch. XII' not a page."
+    },
+    {
+     "claim": "QUOTE: 'not one comparable to this in solemn beauty and majestic grandeur' (Legge ch. XII)",
+     "verdict": "confirmed",
+     "source": "https://gutenberg.org/cache/epub/64535/pg64535-images.html - the sentence reads 'there was not one comparable to this in solemn beauty and majestic grandeur'; page not confirmed (ch. XII begins p.33)."
+    },
+    {
+     "claim": "QUOTE: 'Four hundred years after my departure from the world' (Beal vol. 1, Gandhara)",
+     "verdict": "confirmed",
+     "source": "https://archive.org/stream/siyukibuddhistr01bealgoog/siyukibuddhistr01bealgoog_djvu.txt - printed p.99, Book II (the scan has a stray comma: 'departure from, the world'); wisdomlib ch.21 gives the clean text."
+    },
+    {
+     "claim": "QUOTE: 'just been destroyed by a fire calamity' (Beal vol. 1, Gandhara)",
+     "verdict": "confirmed",
+     "source": "https://archive.org/stream/siyukibuddhistr01bealgoog/siyukibuddhistr01bealgoog_djvu.txt - printed p.103 per scan reading; also wisdomlib doc220201. Verify page against the scan image before printing the page number."
+    }
+   ]
+  }
+ },
+ {
+  "topic": "Sites connected to Peshawar Museum and KP Directorate of Archaeology fieldwork: facts, confidence, sources and approximate coordinates",
+  "facts": [
+   {
+    "claim": "TAKHT-I-BAHI: UNESCO inscribed it in 1980 (4th session, ref. 140, criterion iv) as 'Buddhist Ruins of Takht-i-Bahi and Neighbouring City Remains at Sahr-i-Bahlol'. It is a single joint property with Sahri Bahlol.",
+    "confidence": "high",
+    "sources": [
+     "https://whc.unesco.org/en/list/140",
+     "https://en.wikipedia.org/wiki/Takht-i-Bahi"
+    ],
+    "note": "The UNESCO page returned 403 here. The year, name and criterion were read from search snippets of the UNESCO page and the Wikipedia article. Re-check once on whc.unesco.org before print. Approx coords 34.29 N, 71.95 E."
+   },
+   {
+    "claim": "Takht-i-Bahi is a Buddhist monastic complex on a hill, about 15 km from Mardan. It was founded in the early 1st century CE (an inscription naming the Indo-Parthian king Gondophares, reigned c. 20-46 CE, was found there). Wikipedia says it was in use until the 7th century CE.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Takht-i-Bahi",
+     "https://whc.unesco.org/en/list/140"
+    ],
+    "note": "Search snippets of the UNESCO text confirm the 'early 1st century' founding. The '7th century' end date comes only from Wikipedia and was not found in UNESCO text. Do not print '46 CE' as a founding date. Phrase as 'founded in the 1st century CE, in use for several centuries'."
+   },
+   {
+    "claim": "Takht-i-Bahi's first modern reference is dated 1836 and explorations began in 1864. A major restoration was done in the 1920s.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Takht-i-Bahi"
+    ],
+    "note": "Wikipedia only. The page names no excavators; I did not verify attributions to Cunningham or Marshall."
+   },
+   {
+    "claim": "SAHRI BAHLOL (Sahr-i-Bahlol): a small fortified Kushan-period town beside Takht-i-Bahi, in Mardan district. It is part of the same UNESCO property (1980). The ruins stand on a hillock enclosed by a stone wall.",
+    "confidence": "high",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sahri_Bahlol",
+     "https://whc.unesco.org/en/list/140"
+    ],
+    "note": "Approx coords 34.26 N, 71.95 E (Wikipedia gives 34°15'19.7\"N, 71°57'02.5\"E)."
+   },
+   {
+    "claim": "Digs at Sahri Bahlol were done in the Marshall era, c. 1907-1912. Sculptures from there, including a seated Buddha excavated in 1909-10, are in the Peshawar Museum. Other pieces went to Patna, the Indian Museum Kolkata and the British Museum.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sahri_Bahlol"
+    ],
+    "note": "Dates come from photo captions on Wikipedia, not a primary report. The 1907 Spooner Sahri Bahlol attribution is NOT supported. Check Marshall/ASI Annual Reports before naming an excavator."
+   },
+   {
+    "claim": "SHAH-JI-KI-DHERI (Kanishka stupa): a mound about 6 km from old Peshawar, outside Ganj Gate in the Akhunabad area. David Brainard Spooner of the Archaeological Survey of India excavated it in 1908-09 and identified it as the great stupa attributed to Kanishka.",
+    "confidence": "high",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Shaji-ki-Dheri",
+     "https://en.wikipedia.org/wiki/Kanishka_Stupa",
+     "https://gandhari-texts.sydney.edu.au/edition/gilded-bronze-reliquary-casket-shah-ji-ki-%e1%b8%8dheri-peshawar/"
+    ],
+    "note": "Coords 34.00 N, 71.59 E (Wikipedia: 33.9994, 71.5918). Spooner's report is 'Excavations at Shah-ji-ki-Dheri', ASI Annual Report 1908-09, p. 49 (cited by Wikipedia)."
+   },
+   {
+    "claim": "Stupa size: the central square plinth was about 175 ft (53 m) wide, and about 272 ft (83 m) including the stairs. Modern estimates of the stupa's original height are c. 120 m. The Chinese pilgrims Faxian (400s CE), Sung Yun (c. 520 CE), Xuanzang and Hyecho (726 CE) described the stupa and gave very large heights.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kanishka_Stupa"
+    ],
+    "note": "Wikipedia only. Heights are estimates. Verify the pilgrim accounts in Beal 1884 or Legge 1886 before quoting."
+   },
+   {
+    "claim": "The KANISHKA CASKET is a gilded copper-alloy (bronze) reliquary found by Spooner's team in 1909 in a collapsed chamber near the centre of the stupa. It is kept in the Peshawar Museum. A replica is in the British Museum, which cleaned and restored it in 1960-64.",
+    "confidence": "high",
+    "sources": [
+     "https://gandhari-texts.sydney.edu.au/edition/gilded-bronze-reliquary-casket-shah-ji-ki-%e1%b8%8dheri-peshawar/",
+     "https://en.wikipedia.org/wiki/Kanishka_Casket"
+    ],
+    "note": "Gandhari-texts (Sydney) says the reliquary went to the British Museum in 1960 and that replicas were made. Wikipedia cites R. M. Organ, British Museum Quarterly 1964, for the restoration. Dimensions were not found."
+   },
+   {
+    "claim": "The casket's inscription is in Kharoshthi (Gandhari). It records a relic donation by two fire-hall (agnisala) architects, Mahasena and Samgharaksita, at the Kanishka monastery in Kanishkapura, for the welfare of all beings and for the Sarvastivada teachers. The 1909 reading of a Greek artist 'Agesilas' is now rejected.",
+    "confidence": "medium",
+    "sources": [
+     "https://gandhari-texts.sydney.edu.au/edition/gilded-bronze-reliquary-casket-shah-ji-ki-%e1%b8%8dheri-peshawar/",
+     "https://en.wikipedia.org/wiki/Kanishka_Casket"
+    ],
+    "note": "The Catalog of Gandhari Texts gives the content only in summary, so verify the exact reading against Baums 2012 (Catalog and Revised Text and Translations of Gandharan Reliquary Inscriptions) before printing a translation."
+   },
+   {
+    "claim": "The casket's date is uncertain. The Catalog of Gandhari Texts lists the date as 'Unknown' and suggests the deposit was under Huvishka (c. 150-80 CE), based on a coin of Huvishka found with the relics. Wikipedia's '127 CE, year 1 of Kanishka' reflects the traditional reading.",
+    "confidence": "low",
+    "sources": [
+     "https://gandhari-texts.sydney.edu.au/edition/gilded-bronze-reliquary-casket-shah-ji-ki-%e1%b8%8dheri-peshawar/",
+     "https://en.wikipedia.org/wiki/Kanishka_Casket"
+    ],
+    "note": "The casket names Kanishka's monastery; it does not prove he built the stupa. Safe wording: 'second century CE, linked to the Kanishka monastery'. Do not print an exact year."
+   },
+   {
+    "claim": "Three bone fragments said to be Buddha relics were found with the casket. The British sent them to Burma in 1910. They are now in a Buddhist shrine/museum at the foot of Mandalay Hill.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kanishka_Casket",
+     "https://gandhari-texts.sydney.edu.au/edition/gilded-bronze-reliquary-casket-shah-ji-ki-%e1%b8%8dheri-peshawar/"
+    ],
+    "note": "The gandhari-texts page says the relics went to a Buddhist temple in Mandalay. Wikipedia's wording is 'museum at the base of Mandalay Hill'. Wikipedia's Kanishka Stupa page calls the casket 'a six-sided rock crystal reliquary', which looks wrong: the bronze casket is the Kanishka casket, and a smaller crystal vessel held the relics inside it."
+   },
+   {
+    "claim": "JAMAL GARHI (Mardan district) is a Buddhist monastery of roughly the 1st to 5th century CE, about 13 km from Mardan. Cunningham noted it in 1848, Lumsden opened the stupa in 1852 and Lt Cromton excavated it in 1871. Many of the 1871 sculptures went to the British Museum and Calcutta.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jamal_Garhi"
+    ],
+    "note": "Approx coords 34.32 N, 72.07 E. Sources conflict on who found what in 1848/1852, so verify against Cunningham's ASI reports. A Kharoshthi inscription from the monastery is said to be in the Peshawar Museum (Wikipedia only)."
+   },
+   {
+    "claim": "BUTKARA I (near Mingora, Swat): an Italian mission under Domenico Faccenna excavated it from 1956 to 1962. The stupa was enlarged five times, each time enclosing the earlier one. Its construction is usually dated to the 2nd century BCE, and an Ashokan origin is possible but unproven.",
+    "confidence": "high",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Butkara_Stupa"
+    ],
+    "note": "Coords 34.76 N, 72.36 E (34°45'26\"N 72°21'44\"E). Finds are mainly in the Swat Museum, the MAO in Turin and the Museo Nazionale d'Arte Orientale in Rome. Wikipedia names only the Rome and Turin museums, so confirm the Swat Museum holding separately."
+   },
+   {
+    "claim": "Butkara I yielded an Indo-Corinthian capital of a Buddhist devotee, found with a reliquary and a coin of Azes II. Coins found there span Chandragupta Maurya, Menander I, Azes II and Kujula Kadphises.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Butkara_Stupa"
+    ],
+    "note": "The Chandragupta Maurya coin attribution is unusual; verify with Faccenna's Butkara I reports before printing."
+   },
+   {
+    "claim": "New Italian-KP Archaeology Department fieldwork at Butkara I (reported in Dawn in March 2026) found an earlier unknown construction beneath a main structure and a Mauryan silver coin. It also found pottery dated to the 4th-3rd century BCE and rice, pulses and grape remains. Dr Elisa Iori leads it.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.dawn.com/news/1986009"
+    ],
+    "note": "A single news report dated 28 March 2026. Preliminary results, not a publication."
+   },
+   {
+    "claim": "SAIDU SHARIF I (Swat): a stupa and monastery excavated by the Italian mission from 1963, with a pause in 1966-77 and work ending in 1982. Callieri and Faccenna wrote the reports. Phase 1 is dated from 25 BCE to the end of the 1st century CE, phase 2 to the 2nd-3rd century and phase 3 to the 4th-5th century.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Saidu_Sharif_Stupa"
+    ],
+    "note": "Coords 34.76 N, 72.36 E (about the same point as Butkara I; Wikipedia gives the same figures for both, so treat as approximate only). Wikipedia's single-source page and the Swat town page give different dates (2nd c. BCE vs 1st c. CE). Olivieri's 2022 monograph dates the stupa c. 50 CE. Use the Olivieri/Callieri publications for the date."
+   },
+   {
+    "claim": "AMLUK-DARA stupa (Swat) is a Buddhist complex about 5 km from Barikot. Aurel Stein noted it in 1926 and Giuseppe Tucci documented it in 1956. DOAM did small-scale conservation in 1958-59. The Italian mission has worked there since 1990 and had its first excavation season in 2011-12.",
+    "confidence": "medium",
+    "sources": [
+     "https://dawn.com/news/1195215/amluk-darra-where-tourists-enjoy-scenery-and-history",
+     "https://arca.unive.it/retrieve/e1660ecf-651e-41a6-943c-e6cddcf4fd42/16-15-PB.pdf"
+    ],
+    "note": "Coords 34.65 N, 72.21 E (Olivieri's report: 34°38'50\"N, 72°12'23\"E, about 1035 m asl). Wikipedia's longitude 72°17' looks wrong. The Dawn 2015 line 'Faccenna researched it in the 1960s-70s' was not confirmed elsewhere, so do not print it. Dating: Olivieri says the main stupa and sacred area date from about the 3rd century and were used to the 11th."
+   },
+   {
+    "claim": "The KP Directorate of Archaeology and Museums did a new excavation at Amluk-dara in 2019-20, exposing architectural elements, stupas and many relief panels. A stele of a Bodhisattva from the site is in the Swat Museum.",
+    "confidence": "low",
+    "sources": [
+     "https://arca.unive.it/retrieve/e1660ecf-651e-41a6-943c-e6cddcf4fd42/16-15-PB.pdf"
+    ],
+    "note": "Found only in a search summary of an Italian-mission paper. I did not open the full text. Confirm with DOAM or the mission before printing."
+   },
+   {
+    "claim": "ABBA SAHIB CHEENA (Abbasahib-China, Barikot, Swat) was excavated by the KP Directorate of Archaeology and Museums from December 2020, with team leader Saqib Raza and Dr Abdul Samad as director. Dr Luca Olivieri of the Italian mission was involved. A Dawn report of 8 Feb 2021 describes it as a Kushan-era Buddhist site.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.dawn.com/news/1606050",
+     "https://pakobserver.net/archaeologists-start-excavation-at-2000-years-old-buddhist-site-in-swat/"
+    ],
+    "note": "Coords are approximate: about 34.67 N, 72.21 E, near Barikot. I could not find exact coordinates, so mark this one 'schematic only'. Pak Observer and Nayadaur called it the department's first scientific excavation there, which may mean first by the Directorate, so check."
+   },
+   {
+    "claim": "The 2020-21 Abba Sahib Cheena dig reported rare 1st-century fresco paintings (six visible and intact), Kharoshthi inscriptions and coins. Officials called it the first intact frescoes from a Kushan-era Gandhara site.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.dawn.com/news/1606050"
+    ],
+    "note": "This is the Directorate's claim as reported by Dawn. Treat 'first ever' as an official claim and attribute it. The Italian mission also worked at the site in a 2014 field school, so 'first excavation' is risky wording."
+   },
+   {
+    "claim": "HUND (ancient Udabhandapura, Swabi district) lies on the right bank of the Indus about 80 km east of Peshawar. It was a capital of Gandhara in the Turk Shahi / Hindu Shahi period, until Mahmud of Ghazni defeated Anandapala in the early 11th century. Dawn calls it the third Hindu Shahi capital after Charsadda and Peshawar.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hund,_Khyber_Pakhtunkhwa",
+     "https://www.dawn.com/news/742955/new-findings-highlight-glory-of-ancient-hund-city"
+    ],
+    "note": "Coords 34.01 N, 72.43 E (Hund Museum: 34.0141, 72.4329). The ancient name is recorded in the Jayapaladeva-period Hund inscription (Wikipedia/search summary). Accounts of the order of capitals differ, so use 'a Hindu Shahi capital'."
+   },
+   {
+    "claim": "The KP Directorate began excavation at Hund in June 1996 (inaugurated by Dr A. H. Dani). It found houses, coins, boundary walls and a drainage system from Kushan, Hindu Shahi and Islamic periods. The Hund Museum holds about 800 items.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.dawn.com/news/742955/new-findings-highlight-glory-of-ancient-hund-city",
+     "https://en.wikipedia.org/wiki/Hund_Museum"
+    ],
+    "note": "Sources disagree on the Hund Museum's opening: Wikipedia says 2009 (inaugurated by Dr Dani, who died in 2009), Pak Tourism Portal says 2002, and Dawn says land was acquired in 2002. Safest: 'opened in the 2000s'. Alexander's 327 BC Indus crossing at Hund is a local tradition, not proven."
+   },
+   {
+    "claim": "RANIGAT (Nogram village, Buner) is a Buddhist monastic complex on a ridge, described as the largest monastic complex of Gandhara. A Kyoto University mission excavated it, with surveys from 1962 and intensive work from about the early to mid-1980s into the 1990s. It was added to UNESCO's Tentative List on 30 January 2004.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ranigat",
+     "https://kyukan.repo.nii.ac.jp/record/181/files/The_Journal_of_KNS-V05_N01_2003-029-038.pdf"
+    ],
+    "note": "Coords 34.23 N, 72.45 E (34°13'50\"N 72°26'56\"E). Wikipedia says UNESCO-Japanese team; other sources say Kyoto University and give start years from 1982 to 1984. Dates conflict, so use 'Kyoto University expedition, 1980s-90s'. The site is best dated 2nd-6th century CE by Wikipedia's infobox, but a 'first-sixth century' range also appears."
+   },
+   {
+    "claim": "ZAR DHERI (Tambah village near Shinkiari, Mansehra district, Hazara) is a stupa and monastery documented by H. Hargreaves in 1922 and excavated 1995-99 by the Tokyo National Museum Archaeological Mission with the Department of Archaeology (Pakistan). It is dated to roughly the 1st-5th century CE.",
+    "confidence": "high",
+    "sources": [
+     "https://doam.gov.pk/public/sites/10352"
+    ],
+    "note": "Coords 34.50 N, 73.27 E (DOAM: 34.49896, 73.27108). It is in Mansehra, not Swabi."
+   },
+   {
+    "claim": "Zar Dheri's finds include 146 stone sculptures and architectural pieces, coins and ceramics, plus a monastery about 85 m by 52 m. Its cruciform stupa (stairs on all four sides) is identified in later study as the earliest known cruciform stupa in South Asia. Hazara University did a smaller 2021 excavation (Shakirullah, Abdul Hameed, Muhammad Zahoor).",
+    "confidence": "medium",
+    "sources": [
+     "https://doam.gov.pk/public/sites/10352",
+     "https://ph.hu.edu.pk/public/uploads/vol-13/A%2012.%20Shakirullah,%20Abdul%20Hameed%20and%20Muhammad%20Zahoor.pdf"
+    ],
+    "note": "'Earliest cruciform stupa' is a scholarly claim from Abdul Hameed's PhD work. Attribute it. The Hazara University paper is in volume 13 of its journal; I did not confirm the 2021 date from the paper itself."
+   },
+   {
+    "claim": "SHAPOLA (Sphola) stupa stands in a ravine in Zarai village in the Khyber Pass, midway between Ali Masjid and Landi Kotal, about 25 km from Jamrud. It is a stone stupa with a dome on a three-tiered base, and is called the most complete Buddhist monument in the Khyber Pass.",
+    "confidence": "high",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sphola_Stupa",
+     "https://pakheritage.org/shpola-stupa/"
+    ],
+    "note": "Coords 34.07 N, 71.21 E (34.0747, 71.2083). Date is uncertain: 2nd century CE (late Kushan) per Wikipedia, 1st-3rd century on one heritage site, 1st-5th century on the KP list. John Burke photographed it in 1878. Sculptures from it are in the Peshawar Museum (Wikipedia)."
+   },
+   {
+    "claim": "The KP Archaeology Department began restoration of Shapola stupa in 2021. A later report said work was suspended after part of the stone mound collapsed following unauthorised blasting.",
+    "confidence": "low",
+    "sources": [
+     "https://tribune.com.pk/story/2290419/buddhist-stupa-restoration-begins",
+     "https://www.dawn.com/news/1802459"
+    ],
+    "note": "Only seen as a search summary. Open the Dawn 1802459 article to confirm before using."
+   },
+   {
+    "claim": "MOHMAND SURVEY 2021: the KP Department of Archaeology and Museums did what Dr Abdul Samad called the first scientific archaeological survey of Mohmand district in December 2021. The team reported about 53 sites, including prehistoric caves, rock carvings, and Buddhist and Hindu Shahi sites. The survey cost about two million (currency unstated).",
+    "confidence": "medium",
+    "sources": [
+     "https://dailytimes.com.pk/858468/pre-historic-archaeological-sites-discovered-in-mohmand",
+     "https://gulfnews.com/world/asia/pakistan/pakistans-trove-of-ancient-treasures-lost-civilizations-and-hidden-relics-1.85424402",
+     "https://www.bolnews.com/pakistan/2022/01/mohmands-ancient-glory/amp"
+    ],
+    "note": "The count '53' comes from the Daily Times (page not fetched; seen in search summary). Gulf News gives the December 2021 date but no count. I found NO published report or site-by-site list. Say 'about 53 sites reported'. Approx coords for the district centre: 34.45 N, 71.40 E (low). An earlier 2002-03 Bajaur-Mohmand survey exists, so 'first' should be attributed as 'first scientific survey since colonial times', per Samad."
+   },
+   {
+    "claim": "An older survey of Mohmand and Bajaur was done in 2002-03, and the Shani Khel petroglyph site (eleven horse riders on a boulder) is published in a Hazara University journal.",
+    "confidence": "medium",
+    "sources": [
+     "https://ph.hu.edu.pk/public/uploads/vol-15/3.%20Petroglyphs%20Site%20at%20Shani%20Khel,%20District%20Mohmand.pdf"
+    ],
+    "note": "From a search summary of the paper. This gives context so the 2021 survey is not described as the first-ever survey."
+   }
+  ],
+  "misconceptions": [
+   "The Fasting Buddha (Starving Siddhartha) is in the Lahore Museum, not the Peshawar Museum.",
+   "The Kanishka casket is in the Peshawar Museum, but the Buddha relics it held are in Mandalay, Burma, since 1910. The British Museum holds only a replica.",
+   "Spooner's reading of 'Kanishka' in the casket inscription is disputed. The casket names the Kanishka monastery, and does not prove Kanishka built the stupa. The name of 'Agesilas' the Greek artist was a misreading; the word is now read as agnisala (fire-hall / refectory).",
+   "The '127 CE' date for the casket is widely repeated but is not secure. The Catalog of Gandhari Texts leaves the date unknown and suggests Huvishka-era deposit, with a coin of Huvishka found with it.",
+   "Takht-i-Bahi's '46 CE' is the end of Gondophares' reign, not a founding date.",
+   "Zar Dheri is in Mansehra district (Hazara), not Swabi or Swat. Do not confuse it with Aziz Dheri and Baho Dheri in Swabi.",
+   "Wikipedia's longitude for Amluk-dara (72°17') appears to be wrong. Olivieri's report gives 72°12'23\"E.",
+   "Butkara I and Saidu Sharif I are different sites. Wikipedia lists the same coordinates for both, which is an error.",
+   "The 2021 Mohmand survey was not the first survey of Mohmand ever, only the first 'scientific' Directorate survey of the district since the colonial era per Dr Abdul Samad. There was a 2002-03 Bajaur-Mohmand survey.",
+   "Abba Sahib Cheena was reported as the Directorate's 'first excavation' there, but the Italian mission ran a field school at the site in 2014. Use 'Directorate excavation 2020-21'."
+  ],
+  "quotes": [],
+  "key": "sites",
+  "verification": {
+   "checks": [
+    {
+     "claim": "Takht-i-Bahi UNESCO 1980 (4th session, ref 140, criterion iv), joint property with Sahr-i-Bahlol",
+     "verdict": "confirmed",
+     "source": "https://whc.unesco.org/en/list/140"
+    },
+    {
+     "claim": "Takht-i-Bahi ~15 km from Mardan, founded early 1st c. CE, Gondophares inscription (reign c.20-46), used to 7th c.",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Takht-i-Bahi (secondary; Wikipedia says 'likely' early 1st c.; inscription year not given there - cite the inscription date from Konow/CII before using)"
+    },
+    {
+     "claim": "First modern reference 1836, explorations 1864, major restoration 1920s",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Takht-i-Bahi (secondary only; 1836 was a French officer describing remains at Mazdoorabad)"
+    },
+    {
+     "claim": "Sahri Bahlol: small fortified Kushan-period town beside Takht-i-Bahi, same UNESCO property, ruins on hillock inside stone wall",
+     "verdict": "corrected",
+     "corrected_claim": "Sahr-i-Bahlol is a small fortified city of the same period, but it is a separate component about 5 km from Takht-i-Bahi (UNESCO map data: Takht-i-Bahi 42.68 ha, Sahri Bahlol 8.05 ha). Say 'about 5 km away', not 'beside'. Hillock/stone wall detail not verified.",
+     "source": "https://whc.unesco.org/en/list/140"
+    },
+    {
+     "claim": "Sahri Bahlol digs c.1907-1912; seated Buddha 1909-10 in Peshawar Museum; other pieces to Patna, Indian Museum, British Museum",
+     "verdict": "unsupported",
+     "source": "Not independently checked in this pass; no source found"
+    },
+    {
+     "claim": "Shah-ji-ki-Dheri: mound ~6 km from old Peshawar, outside Ganj Gate in Akhunabad; Spooner excavated 1908-09 and identified it as Kanishka's stupa",
+     "verdict": "corrected",
+     "corrected_claim": "Site is outside Ganj (Gunj) Gate in Akhunabad, excavated by Spooner 1908-09 (confirmed). The '~6 km' distance is not supported by the source found. Also, later scholarship has tempered Spooner's identification (iconographic/epigraphic studies), so 'identified as' is safer than 'is'.",
+     "source": "https://en.wikipedia.org/wiki/Kanishka_Stupa ; Tan 2024 https://eprints.soas.ac.uk/39822/1/Tan_2024.pdf"
+    },
+    {
+     "claim": "Stupa plinth 175 ft (53 m), ~272 ft (83 m) with stairs; modern height estimate ~120 m; Faxian, Sung Yun, Xuanzang, Hyecho gave very large heights",
+     "verdict": "corrected",
+     "corrected_claim": "Plinth 175 ft (53 m), ~272 ft (83 m) with stairs, modern estimate ~400 ft (120 m): confirmed (Wikipedia, secondary). Faxian called it the highest of all towers (no number in that source); Sung Yun (520 CE) gave 700 ft. Hyecho (726) described the glow, with no height given. Xuanzang's figure not verified here. Do not say all four gave heights.",
+     "source": "https://en.wikipedia.org/wiki/Kanishka_Stupa ; check Beal 1884 and Legge 1886 for exact figures"
+    },
+    {
+     "claim": "Kanishka casket: gilded copper-alloy, found 1909 in collapsed chamber near centre, kept in Peshawar Museum; replica in British Museum which cleaned/restored it 1960-64",
+     "verdict": "corrected",
+     "corrected_claim": "Gilded copper reliquary, Spooner's excavation 1908-09, original in Peshawar Museum: confirmed. Replica/BM detail is contested: sources say the BM cleaned it c.1960 and made two copies (one kept in London, one sent to Peshawar), so some scholars question which object on display is original. The 1960-64 date range was not verified.",
+     "source": "https://en.wikipedia.org/wiki/Kanishka_Casket ; https://gandhari-texts.sydney.edu.au/edition/gilded-bronze-reliquary-casket-shah-ji-ki-%e1%b8%8dheri-peshawar/"
+    },
+    {
+     "claim": "Inscription in Kharoshthi; donation by fire-hall (agnisala) architects Mahasena and Samgharaksita at Kanishka monastery in Kanishkapura for Sarvastivada teachers; 'Agesilas' reading rejected",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Kanishka_Casket ; Gandhari Texts (Univ. of Sydney) edition. Note: one summary glossed agnisala as 'refectory'; keep 'fire hall' per the Gandhari edition. Kanishkapura reading not independently verified."
+    },
+    {
+     "claim": "Three bone fragments found with casket, sent by British to Burma 1910, now at foot of Mandalay Hill",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Kanishka_Casket ; https://en.wikipedia.org/wiki/Kanishka_Stupa (U Khanti Hall, Mandalay Hill). Date 1910 is from secondary sources; Spooner's 1912 report would be the primary."
+    },
+    {
+     "claim": "Jamal Garhi: 1st-5th c. CE, ~13 km from Mardan; Cunningham 1848, Lumsden 1852, Lt Cromton 1871; sculptures to BM and Calcutta",
+     "verdict": "unsupported",
+     "source": "Not checked in this pass"
+    },
+    {
+     "claim": "Butkara I: Italian mission under Faccenna 1956-62; stupa enlarged five times; usually dated 2nd c. BCE; Ashokan origin possible but unproven",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Butkara_Stupa ; Faccenna 1980. Note the Ashokan hypothesis rests on a Chandragupta Maurya coin in the oldest stratum (secondary source)."
+    },
+    {
+     "claim": "Butkara I: Indo-Corinthian capital with reliquary and Azes II coin; coins span Chandragupta, Menander I, Azes II, Kujula Kadphises",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Butkara_Stupa (capital, reliquary, Azes II, Chandragupta coin confirmed; Menander I and Kujula Kadphises coins not independently verified)"
+    },
+    {
+     "claim": "2026 Italian-KP fieldwork at Butkara I (Dawn, March 2026): earlier construction, Mauryan silver coin, 4th-3rd c. BCE pottery, rice/pulses/grapes; led by Dr Elisa Iori",
+     "verdict": "unsupported",
+     "source": "Not checked in this pass; verify against the Dawn article directly before use"
+    },
+    {
+     "claim": "Saidu Sharif I: Italian excavations from 1963, pause 1966-77, ended 1982; phases 25 BCE-1st c., 2nd-3rd c., 4th-5th c.",
+     "verdict": "unsupported",
+     "source": "Not checked in this pass"
+    },
+    {
+     "claim": "Amluk-dara: ~5 km from Barikot; Stein 1926, Tucci 1956, DOAM 1958-59, Italian mission since 1990, first season 2011-12",
+     "verdict": "unsupported",
+     "source": "Not checked in this pass"
+    },
+    {
+     "claim": "Abba Sahib Cheena (Barikot): KP Directorate dig from Dec 2020, team leader Saqib Raza, Dr Abdul Samad director, Dr Luca Olivieri involved, Dawn 8 Feb 2021 Kushan-era Buddhist site",
+     "verdict": "corrected",
+     "corrected_claim": "Dawn (8 Feb 2021) confirms the site, Samad as KP director of archaeology and museums, and Prof Luca (Olivieri) quoted; one outlet says the Italian mission led the excavation. No source found naming Saqib Raza; drop or verify.",
+     "source": "https://www.dawn.com/news/1606050"
+    },
+    {
+     "claim": "2020-21 dig reported 1st-c. frescoes (six intact), Kharoshthi inscriptions, coins; called first intact frescoes from a Kushan-era Gandhara site",
+     "verdict": "confirmed",
+     "source": "https://www.dawn.com/news/1606050 ; https://www.buddhistdoor.net/news/archaeologists-unearth-ancient-buddhist-complex-in-pakistan/ (frame as Samad's claim; Kharoshthi inscriptions and coins not checked)"
+    },
+    {
+     "claim": "Hund (Udabhandapura): right bank of Indus ~80 km east of Peshawar; Hindu Shahi capital until Mahmud defeated Anandapala; third Hindu Shahi capital per Dawn",
+     "verdict": "unsupported",
+     "source": "Not checked in this pass"
+    },
+    {
+     "claim": "Hund excavation by KP Directorate from June 1996 (inaugurated by Dani); houses, coins, walls, drainage; museum ~800 items",
+     "verdict": "unsupported",
+     "source": "Not checked in this pass"
+    },
+    {
+     "claim": "Ranigat: Buner ridge complex, largest monastic complex of Gandhara; Kyoto University surveys 1962, intensive work from 1984; UNESCO Tentative List 30 Jan 2004",
+     "verdict": "confirmed",
+     "source": "https://doam.gov.pk/sites/2370 (Tentative List 30 Jan 2004, criteria ii and iv); Kyoto 1962 survey and 1984 start from a 2003 Japanese journal (https://kyukan.repo.nii.ac.jp/record/181/files/The_Journal_of_KNS-V05_N01_2003-029-038.pdf). 'Largest' is a descriptive claim from secondary sources; dating given variously as 2nd c. or 1st-6th c. CE."
+    },
+    {
+     "claim": "Zar Dheri: documented by Hargreaves 1922, excavated 1995-99 by Tokyo National Museum mission with Dept of Archaeology; ~1st-5th c. CE",
+     "verdict": "confirmed",
+     "source": "https://doam.gov.pk/sites/10352 ; Hazara University paper https://ph.hu.edu.pk/public/uploads/vol-13/A%2012.%20Shakirullah,%20Abdul%20Hameed%20and%20Muhammad%20Zahoor.pdf (Hargreaves publication given as 1922-23; no primary Tokyo report found)"
+    },
+    {
+     "claim": "Zar Dheri: 146 stone sculptures/pieces, monastery 85 x 52 m, earliest known cruciform stupa in South Asia, Hazara University 2021 dig",
+     "verdict": "corrected",
+     "corrected_claim": "Cruciform stupa with four stairs confirmed. 'Earliest in South Asia' appears only as a scholar's claim ('recently declared' in one study), so present it as attributed, not as fact. The 146 sculptures and 85 x 52 m figures were not verified.",
+     "source": "https://ph.hu.edu.pk/public/uploads/vol-13/A%2012.%20Shakirullah,%20Abdul%20Hameed%20and%20Muhammad%20Zahoor.pdf"
+    },
+    {
+     "claim": "Shapola stupa: Zarai village, Khyber Pass, between Ali Masjid and Landi Kotal, ~25 km from Jamrud, three-tiered base, most complete Buddhist monument in Khyber Pass",
+     "verdict": "unsupported",
+     "source": "Not checked in this pass"
+    },
+    {
+     "claim": "Mohmand 2021: KP archaeology dept's first scientific survey in Dec 2021, ~53 sites (caves, rock carvings, Buddhist and Hindu Shahi), cost ~two million (currency unstated)",
+     "verdict": "confirmed",
+     "source": "https://dailytimes.com.pk/858468/pre-historic-archaeological-sites-discovered-in-mohmand ; https://www.bolnews.com/pakistan/2022/01/mohmands-ancient-glory/amp. Bol says 'around 53'; Bol frames it as first government survey since the colonial era, which conflicts with the 2002-03 Hazara University survey in the next claim, so word 'first' as 'first by the department'."
+    },
+    {
+     "claim": "Older Mohmand and Bajaur survey 2002-03; Shani Khel petroglyph (eleven horsemen) published in Hazara University journal",
+     "verdict": "unsupported",
+     "source": "Not checked in this pass"
+    }
+   ]
+  }
+ },
+ {
+  "topic": "Kharosthi script, numerals, Unicode, and spellings of 'Gandhara' (Kharosthi/Gandhari, Urdu, Pashto); Noto Sans Kharoshthi coverage",
+  "facts": [
+   {
+    "claim": "Kharosthi is an Aramaic-derived abugida used to write Gandhari (a north-western Middle Indo-Aryan Prakrit), plus some Sanskrit and Saka; it is also called the Gandhari script. It developed in the Gandhara region.",
+    "confidence": "high",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kharosthi",
+     "https://www.iranicaonline.org/articles/gandhari-language/"
+    ],
+    "note": "Wikipedia is a pointer (cites Salomon 1998, Britannica, Glass/Baums/Salomon 2003). Iranica fetch returned 403; its snippet confirms Gandhari inscriptions are in Kharosthi. Cite Salomon 1998 'Indian Epigraphy' pp. 11-13."
+   },
+   {
+    "claim": "The earliest securely datable Kharosthi texts are Ashoka's Major Rock Edicts at Shahbazgarhi (Mardan) and Mansehra, c. 250 BCE (mid-3rd c. BCE). The script then continued in use to roughly the 3rd century CE in its homeland, and may have lingered to the 4th/5th c. at the margins (Khotan and Niya survivals later).",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kharosthi",
+     "https://en.wikipedia.org/wiki/Mansehra_Rock_Edicts"
+    ],
+    "note": "Wikipedia's own article is internally inconsistent (infobox 4th c. BCE to 4th c. CE; history text says abandoned after 2nd-3rd c. CE; died out in homeland c. 5th c. CE). Safest phrasing for the site: 'from the 3rd century BCE to about the 3rd-4th century CE'. The 'c. 250 BCE' date for the edicts is the commonly cited one; verify against Salomon 1998 before print."
+   },
+   {
+    "claim": "Kharosthi is written right to left (mostly). Numerals follow the same direction.",
+    "confidence": "high",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kharosthi"
+    ],
+    "note": "Unicode bidi class for the block is R, consistent with this."
+   },
+   {
+    "claim": "Kharosthi derives from, and clearly depends on, the Aramaic alphabet (probably the Aramaic of Achaemenid administration, after the conquest of the Indus region c. 500 BCE), but was extensively modified. Scholars still debate whether it evolved gradually or was devised by an individual; no intermediate forms have been found.",
+    "confidence": "high",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kharosthi"
+    ],
+    "note": "Wikipedia cites Dias & Miriyagalla 2007 and Marshall 1918 (Aramaic inscription at Sirkap). Primary scholarly reference: Salomon 1998."
+   },
+   {
+    "claim": "Ashoka's Major Rock Edicts at Shahbazgarhi (Mardan district) and Mansehra (Hazara) are in Kharosthi and Prakrit; all other Ashokan edicts in India are in Brahmi. Both sites are in Khyber Pakhtunkhwa. Mansehra version carries all 14 edicts.",
+    "confidence": "high",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Mansehra_Rock_Edicts",
+     "https://en.wikipedia.org/wiki/Major_Rock_Edicts"
+    ],
+    "note": "Corpus: Hultzsch, Inscriptions of Asoka (CII vol. I, 1925), archive.org id InscriptionsOfAsoka.NewEditionByE.Hultzsch. Also gandhari.org carries edition texts."
+   },
+   {
+    "claim": "Kharosthi numerals: signs for 1, 2, 3, 4, 10, 20, 100, 1000 exist; no zero. The system is additive, reminiscent of Roman numerals, with a multiplicative element for hundreds/thousands (e.g. 900 = 4+4+1 written before the 100 sign, i.e. (1+4+4) x 100).",
+    "confidence": "high",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kharosthi",
+     "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+    ],
+    "note": "Wikipedia cites Glass, Baums & Salomon 2003 (L2/03-314R2 Unicode proposal) and Flegg 2002."
+   },
+   {
+    "claim": "There are no separate signs for 5-9. 5 = 4+1 (sign 4 and sign 1), 6 = 4+2, 7 = 4+3, 8 = 4+4, 9 = 4+4+1. Other numbers are built by addition: e.g. 11 = 10+1, 24 = 20+4, 30 = 20+10. Read and written right to left, so the larger value sits at the right and the smaller units follow to its left (and in the Unicode logical order, the larger value is typed first).",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kharosthi",
+     "https://www.unicode.org/charts/PDF/U10A00.pdf"
+    ],
+    "note": "The additive rule (no 5-9 signs) is high confidence. The 5-9 decomposition is the standard additive consequence and is consistent with the 900 example, but I did not find a primary source printing each of 5-9. Verify numeral-by-numeral ordering with Salomon 1998 or the Glass/Baums/Salomon 2003 proposal (L2/03-314R2) before final copy."
+   },
+   {
+    "claim": "Unicode block 'Kharoshthi' is U+10A00-U+10A5F (added in Unicode 4.1, 2005). Numerals confirmed from UnicodeData.txt: U+10A40 DIGIT ONE, U+10A41 DIGIT TWO, U+10A42 DIGIT THREE, U+10A43 DIGIT FOUR, U+10A44 NUMBER TEN, U+10A45 NUMBER TWENTY, U+10A46 NUMBER ONE HUNDRED, U+10A47 NUMBER ONE THOUSAND, U+10A48 FRACTION ONE HALF. Punctuation U+10A50-U+10A58 (e.g. U+10A56 DANDA, U+10A57 DOUBLE DANDA, U+10A55 LOTUS, U+10A54 MANGALAM).",
+    "confidence": "high",
+    "sources": [
+     "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt",
+     "https://en.wikipedia.org/wiki/Kharosthi"
+    ],
+    "note": "Read directly from the live UnicodeData.txt. HTML entities: &#x10A40; ... &#x10A47;. Block starts at 10A00 (assigned letters 10A00-10A35; signs 10A38-10A3A, 10A3F virama)."
+   },
+   {
+    "claim": "Hultzsch's critical edition (1925) gives the name in Ashoka's Rock Edict V (the 'Yona-Kamboja-Gandhara' list, where Dhamma-mahamatas are sent) as: Shahbazgarhi 'Yona-Kamboya-Gamdharanam' (Kharosthi, with anusvara); Mansehra 'Yona-Kamboja-Gadharana' (no nasal written); Girnar 'Gamdharanam'; Kalsi 'Gamdhalanam'; Dhauli 'Gamdhalesu'. So the two Kharosthi edicts spell it Gamdhara (Shahbazgarhi) and Gadhara (Mansehra).",
+    "confidence": "high",
+    "sources": [
+     "https://archive.org/download/InscriptionsOfAsoka.NewEditionByE.Hultzsch/HultzschCorpusAsokaSearchable_djvu.txt",
+     "https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch"
+    ],
+    "note": "Read in the OCR of Hultzsch (public domain), word index entries 'Gamdharanam Shah. V, 12' and 'Gadharana Man. V, 22' plus the running text. Hultzsch also notes anusvara is often omitted before consonants at Mansehra (so 'Gadhara' = 'Gamdhara' with unwritten nasal). Hultzsch transliterates without long vowel marks (Gamdhara, not Gamdhara with long a); the edition prints the genitive plural 'Gamdharanam', 'of the Gandharas'. Both spellings are genuine, attested Kharosthi forms. OCR is imperfect but multiple independent index/text hits agree."
+   },
+   {
+    "claim": "Unicode sequence to render the Shahbazgarhi form 'Gamdhara' (gaṃ-dha-ra) in logical order: U+10A12 (LETTER GA), U+10A0E (SIGN ANUSVARA), U+10A22 (LETTER DHA), U+10A2A (LETTER RA). Rendered right to left. Mansehra form 'Gadhara': U+10A12 U+10A22 U+10A2A. Optional full form with long a as in Sanskrit Gandhara would add U+10A0C (VOWEL LENGTH MARK) after DHA, but the edicts do not write length.",
+    "confidence": "medium",
+    "sources": [
+     "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt",
+     "https://archive.org/download/InscriptionsOfAsoka.NewEditionByE.Hultzsch/HultzschCorpusAsokaSearchable_djvu.txt"
+    ],
+    "note": "No source prints this Unicode string. I derived it by mapping Hultzsch's transliteration to code points (inherent a, so GA+DHA+RA; nasal as ANUSVARA after the consonant it modifies). The transliteration is high confidence, the mapping is mine and standard. Note U+10A12 is GA, U+10A22 is DHA, U+10A2A is RA, U+10A0E is ANUSVARA (all confirmed in UnicodeData.txt). Code as HTML: &#x10A12;&#x10A0E;&#x10A22;&#x10A2A; and set dir=rtl. Recommend captioning it 'Gadhara/Gamdhara as spelled in Ashoka's edicts at Mansehra/Shahbazgarhi' and checking with an epigraphist. Gandhari.org (Baums & Glass dictionary) is the place to confirm lemma forms; I could not get its entry via fetch."
+   },
+   {
+    "claim": "Old Persian attests the region as Gadara/Gandara (Darius I, Behistun and Persepolis lists), Sanskrit as Gandhara; Chinese transcription is Jiantuoluo (犍陀羅). The 'perfume' (gandha) etymology is only a proposed folk or popular derivation.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gandhara"
+    ],
+    "note": "From Wikipedia Etymology section (pointer only, citations not verified). Old Persian spelled Gadara, also transliterated Gandara since nasals before consonants were omitted in Old Persian. Notable parallel: omission of the nasal is also seen in the Mansehra Kharosthi form."
+   },
+   {
+    "claim": "Urdu spelling of Gandhara: گندھارا (matches the Urdu Wikipedia article title; variant lead forms گانْدھارْ and گنْدھارَ).",
+    "confidence": "high",
+    "sources": [
+     "https://ur.wikipedia.org/wiki/گندھارا"
+    ],
+    "note": "Matches the user's expected spelling."
+   },
+   {
+    "claim": "Pashto spelling of Gandhara: ګندهارا (Pashto Wikipedia title). Pashto uses ګ (gaaf with a dot below) and ه for dh.",
+    "confidence": "medium",
+    "sources": [
+     "https://ps.wikipedia.org/wiki/ګندهارا"
+    ],
+    "note": "Only Wikipedia confirms it; have a native Pashto speaker confirm for the site. Pashto name of Peshawar Museum per Wikipedia: د پېښور موزیم."
+   },
+   {
+    "claim": "Urdu for 'Peshawar Museum': پشاور میوزیم (common/transliterated); official Urdu form per Wikipedia lead: پشاور عجائب گھر (literally 'Peshawar house of wonders'). Wikipedia's Urdu-language link title is عجائب گھر پشاور.",
+    "confidence": "medium",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Peshawar_Museum"
+    ],
+    "note": "Both forms are in use. For a heritage-institution website, پشاور عجائب گھر is the official-style Urdu name and پشاور میوزیم is the colloquial one; ask the museum which they use on signage."
+   },
+   {
+    "claim": "Google Font 'Noto Sans Kharoshthi' exists on Google Fonts (CSS API returns a family at fonts.gstatic.com/s/notosanskharoshthi/v17/...ttf) and its cmap covers all Kharosthi numerals U+10A40-U+10A47 and the fraction U+10A48, plus letters GA (10A12), DHA (10A22), RA (10A2A), ANUSVARA (10A0E), VOWEL LENGTH MARK (10A0C) and DANDA (10A56). 68 code points are covered in the U+10A00-U+10A5F block.",
+    "confidence": "high",
+    "sources": [
+     "https://fonts.googleapis.com/css2?family=Noto+Sans+Kharoshthi",
+     "https://fonts.google.com/noto/specimen/Noto+Sans+Kharoshthi"
+    ],
+    "note": "Verified myself by downloading the v17 TTF from fonts.gstatic.com and parsing its cmap (format 12). Note the font is a single weight (400), regular only. Licence SIL OFL 1.1 (notofonts/kharoshthi repo). Load with font-family 'Noto Sans Kharoshthi' via the Google Fonts CSS2 URL; the font is large-ish but single script so subsetting with &text= is optional. Marked as an SMP (non-BMP) range, so use code point escapes; browsers fall back well."
+   }
+  ],
+  "misconceptions": [
+   "Kharosthi is not derived from Brahmi; it derives from Aramaic. Brahmi and Kharosthi are separate scripts, though both are abugidas. Ashoka's other edicts in India use Brahmi, only the NW ones (Shahbazgarhi, Mansehra) use Kharosthi.",
+   "Kharosthi is written right to left, unlike Brahmi (left to right), so any web rendering needs dir=rtl or bidi handling; Unicode stores text in logical order.",
+   "There are no Kharosthi digits for 5-9 and no zero; 5-9 are built additively from the 4 sign and the 1/2/3 signs. Do not display invented glyphs for 5-9.",
+   "The Gandhara name is not spelled one single way in Kharosthi: Shahbazgarhi has the nasal (Gamdhara) and Mansehra omits it (Gadhara). Presenting 'Gandhara in Kharosthi' as one fixed spelling would be an overstatement; the site should say 'as spelled at Mansehra/Shahbazgarhi'.",
+   "Do not call Kharosthi 'Sanskrit'; its main language is Gandhari Prakrit.",
+   "Fasting Buddha: the famous sculpture is in Lahore Museum, not Peshawar Museum (flagged per brief; not researched further here).",
+   "Kharosthi is sometimes said to end exactly in the 3rd century CE; secondary sources conflict (3rd-5th c. CE) and some later use in Central Asia (Khotan, Niya) is reported, so give a hedged date."
+  ],
+  "quotes": [
+   {
+    "text": "Yona-Kamboja-Gadharana (Mansehra); Yona-Kamboya-Gamdharanam (Shahbazgarhi)",
+    "source": "E. Hultzsch, Inscriptions of Asoka (CII vol. I, 1925), transliteration of Rock Edict V; word index entries 'Gamdharanam Shah. V, 12' and 'Gadharana Man. V, 22'",
+    "public_domain": true
+   },
+   {
+    "text": "Among the Yonas, Kambojas, and Gandharas",
+    "source": "Hultzsch 1925, translation of Rock Edict V (Kalsi version)",
+    "public_domain": true
+   }
+  ],
+  "key": "script",
+  "verification": {
+   "checks": [
+    {
+     "claim": "Kharosthi is an Aramaic-derived abugida for Gandhari, plus some Sanskrit and Saka; also called Gandhari script; developed in Gandhara",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Kharosthi (languages: Gandhari Prakrit, Saka, Sanskrit; developed in Gandhara 5th-3rd c. BCE). 'Gandhari script' alias is common but not independently verified; use 'Kharosthi' as primary name."
+    },
+    {
+     "claim": "Earliest securely datable Kharosthi texts are Ashoka's Major Rock Edicts at Shahbazgarhi and Mansehra c. 250 BCE; script continued to roughly 3rd c. CE, lingering to 4th/5th c.; Khotan and Niya later",
+     "verdict": "corrected",
+     "corrected_claim": "Ashoka's edicts at Shahbazgarhi and Mansehra (mid-3rd c. BCE, c. 250 BCE) are the earliest widely accepted dated Kharosthi. Wikipedia is internally inconsistent on the end date (infobox to 4th c. CE; text: abandoned after 2nd-3rd c. CE, died out in Gandhara c. 5th c. CE, possible survival to 7th c. in Khotan/Niya). Say 'used from the 3rd c. BCE to about the 3rd c. CE in its homeland, with later survivals in Central Asia' and avoid a precise end date. Niya/Khotan documents are mostly 3rd c. CE, not later survivals. Do not call the edicts 'securely dated' to a single year (reign dates 272-231 BCE; edicts are c. 260-250 BCE).",
+     "source": "https://en.wikipedia.org/wiki/Kharosthi ; https://en.wikipedia.org/wiki/Shahbazgarhi"
+    },
+    {
+     "claim": "Kharosthi is written right to left (mostly); numerals follow the same direction",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Kharosthi ('mostly right to left'; numerals like letters written right to left)"
+    },
+    {
+     "claim": "Kharosthi derives from and clearly depends on Aramaic (Achaemenid administration, conquest of Indus c. 500 BCE) but was extensively modified; debate gradual evolution vs individual inventor; no intermediate forms found",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Kharosthi (note: the Achaemenid-conquest c. 500 BCE link is one theory, not settled; phrase as 'probably')"
+    },
+    {
+     "claim": "Shahbazgarhi (Mardan) and Mansehra (Hazara) Major Rock Edicts are in Kharosthi and Prakrit; all other Ashokan edicts in India are in Brahmi; both sites in KP; Mansehra has all 14 edicts",
+     "verdict": "corrected",
+     "corrected_claim": "Shahbazgarhi and Mansehra, both in Khyber Pakhtunkhwa, carry the Major Rock Edicts in Kharosthi (Prakrit); each has the 14 edicts (Wikipedia: Mansehra has 14, Shahbazgarhi 14). Edicts elsewhere in the subcontinent are in Brahmi, but outside it Ashoka also used Greek and Aramaic (Kandahar, Pul-i-Darunta, Laghman, Taxila) so avoid 'all other Ashokan edicts'. Say 'the only Ashokan rock edicts in Kharosthi'. Note: a few minor/fragmentary Kharosthi-related items elsewhere may exist, so keep to 'Major Rock Edicts'.",
+     "source": "https://en.wikipedia.org/wiki/Major_Rock_Edicts ; https://en.wikipedia.org/wiki/Kharosthi"
+    },
+    {
+     "claim": "Kharosthi numerals: signs for 1,2,3,4,10,20,100,1000; no zero; additive with multiplicative element for hundreds/thousands (e.g. 900 = (1+4+4) x 100)",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Kharosthi numerals section (1996 example: 900 = 100x(1+4+4)). Wikipedia says it lacks the subtractive principle of Roman numerals, so 'reminiscent of Roman numerals' is loose; prefer 'additive, no subtractive principle'."
+    },
+    {
+     "claim": "No separate signs for 5-9; 5=4+1, 6=4+2, 7=4+3, 8=4+4, 9=4+4+1; 11=10+1, 24=20+4, 30=20+10; larger value at the right, smaller to its left; in Unicode logical order larger typed first",
+     "verdict": "corrected",
+     "corrected_claim": "No signs for 5-9 is confirmed; 9 = 4+4+1 is confirmed by the Wikipedia 900 example (1+4+4). Values 5-8 and 11, 24, 30 are straightforward additive inferences, not explicitly spelled out on the page I could read. Placement: Wikipedia states numerals are right to left and its worked example 1996 lists 1000, then hundreds, then tens and units in logical order, which means in logical order the largest value is typed first and appears rightmost. A tool summary of the page image suggested the 1000 sign at the far left; I could not resolve that visually, so verify rendering in a browser against a printed source (e.g. Salomon, Indian Epigraphy, or Unicode TR/Chapter 14) before claiming 'larger at right' as fact. Medium confidence.",
+     "source": "https://en.wikipedia.org/wiki/Kharosthi"
+    },
+    {
+     "claim": "Unicode block Kharoshthi is U+10A00-U+10A5F (Unicode 4.1, 2005); numerals U+10A40-10A47 named DIGIT ONE..NUMBER ONE THOUSAND, U+10A48 FRACTION ONE HALF; punctuation U+10A50-10A58 incl. 10A54 MANGALAM, 10A55 LOTUS, 10A56 DANDA, 10A57 DOUBLE DANDA",
+     "verdict": "confirmed",
+     "source": "https://www.alanwood.net/unicode/kharoshthi.html (all names match; block range and v4.1 confirmed; March 2005 per Wikipedia). U+10A48 name was not shown on the Alan Wood page; it is KHAROSHTHI FRACTION ONE HALF per the Unicode chart, widely known but I did not retrieve it directly."
+    },
+    {
+     "claim": "Hultzsch 1925 spellings of Gandhara in Rock Edict V: Shahbazgarhi Gamdharanam; Mansehra Gadharana; Girnar Gamdharanam; Kalsi Gamdhalanam; Dhauli Gamdhalesu",
+     "verdict": "confirmed",
+     "source": "https://archive.org/stream/InscriptionsOfAsoka.NewEditionByE.Hultzsch/HultzschCorpusAsokaSearchable_djvu.txt (Synoptical Texts, Fifth Rock Edict: Girnar 'Gamdharanam' (OCR 'Gamdharanarh', rh = anusvara), Kalsi 'Gamdhalanam', Shahbazgarhi 'Gamdharanam', Mansehra 'Gadharana', Dhauli 'Gamdhalesu' (OCR 'Gaihdhalesu')). Hultzsch also cites 'Gamdharanam' in his Shahbazgarhi phonology section. Caveat: OCR text; check the page image for diacritics."
+    },
+    {
+     "claim": "Unicode sequence for 'Gamdhara': U+10A12 U+10A0E U+10A22 U+10A2A; Mansehra 'Gadhara': U+10A12 U+10A22 U+10A2A; optional U+10A0C VOWEL LENGTH MARK",
+     "verdict": "corrected",
+     "corrected_claim": "All code point names are confirmed (GA 10A12, ANUSVARA 10A0E, DHA 10A22, RA 10A2A, VOWEL LENGTH MARK 10A0C). But in Kharosthi the anusvara is a sign placed on the consonant it follows in logical order: GA + ANUSVARA is correct. Note Hultzsch's Shahbazgarhi form 'Gamdharanam' has an additional NA (Gamdharanam = gaṃdhāra-ṇaṃ, a genitive plural with ending -naṃ); the stem 'Gamdhara' alone is a constructed form, not an attested word-form, so label it 'stem as in Hultzsch' or use the attested 'Gamdharanam'/'Gadharana'. Mansehra 'Gadharana' is likewise genitive plural. Also, in Kharosthi each consonant carries inherent a, so the sequence renders ga-ṃ-dha-ra correctly. I did not render-test the glyphs.",
+     "source": "https://www.alanwood.net/unicode/kharoshthi.html ; Hultzsch synoptical text on archive.org"
+    },
+    {
+     "claim": "Old Persian attests the region as Gadara/Gandara (Darius I, Behistun and Persepolis lists), Sanskrit Gandhara; Chinese Jiantuoluo (犍陀羅); 'perfume' (gandha) etymology only a proposal",
+     "verdict": "confirmed",
+     "source": "https://en.wikipedia.org/wiki/Gandhara (Old Persian Gadara/Gandara, Behistun; Chinese Jiantuoluo 犍陀羅; gandha 'perfume' is 'one proposed origin'). Persepolis mention not verified from this source; cite Behistun only unless you check the Persepolis (DPe) list separately."
+    },
+    {
+     "claim": "Urdu spelling of Gandhara: گندھارا (matches Urdu Wikipedia title; variant lead forms گانْدھارْ and گنْدھارَ)",
+     "verdict": "confirmed",
+     "source": "https://ur.wikipedia.org/wiki/گندھارا (title گندھارا; lead gives گانْدھارْ and گنْدھارَ)"
+    },
+    {
+     "claim": "Pashto spelling of Gandhara: ګندهارا (Pashto Wikipedia title)",
+     "verdict": "confirmed",
+     "source": "https://ps.wikipedia.org/wiki/ګندهارا (page title ګندهارا). Spelling is Wikipedia's, not an authoritative orthography standard; have a native Pashto speaker check."
+    },
+    {
+     "claim": "Urdu for Peshawar Museum: پشاور میوزیم common; official/lead form پشاور عجائب گھر; Wikipedia link title عجائب گھر پشاور",
+     "verdict": "unsupported",
+     "corrected_claim": "Could only partially verify: the Urdu Wikipedia article describes the museum with the term عجائب گھر (house of wonders / museum) and I could not confirm the exact article title or the lead form. The generic Urdu word for museum is عجائب گھر or میوزیم; both are acceptable. Have the museum or an Urdu reader confirm the exact signage form (e.g. from the museum's own sign or the KP Directorate website) before using it as 'official'.",
+     "source": "https://ur.wikipedia.org/wiki/پشاور_عجائب_گھر (title not confirmed from fetched page)"
+    },
+    {
+     "claim": "Google Font Noto Sans Kharoshthi exists, CSS API returns fonts.gstatic.com/s/notosanskharoshthi/v17/...ttf; covers numerals U+10A40-47, fraction, letters GA, DHA, RA, ANUSVARA, VOWEL LENGTH MARK, DANDA; 68 code points",
+     "verdict": "corrected",
+     "corrected_claim": "Existence and the CSS URL are confirmed: https://fonts.googleapis.com/css2?family=Noto+Sans+Kharoshthi returns font-family 'Noto Sans Kharoshthi' with src https://fonts.gstatic.com/s/notosanskharoshthi/v17/Fh4qPiLjKS30-P4-pGMMXCCfvkc5Vd7KE5z4.ttf (single TTF, no unicode-range). I did not inspect the cmap, so the specific coverage list and the '68 code points' count are unverified; test by rendering each code point before publishing and keep a fallback font.",
+     "source": "https://fonts.googleapis.com/css2?family=Noto+Sans+Kharoshthi ; https://fonts.google.com/noto/specimen/Noto+Sans+Kharoshthi"
+    },
+    {
+     "claim": "QUOTE: 'Yona-Kamboja-Gadharana (Mansehra); Yona-Kamboya-Gamdharanam (Shahbazgarhi)' from Hultzsch 1925 RE V transliteration, with index entries 'Gamdharanam Shah. V, 12' and 'Gadharana Man. V, 22'",
+     "verdict": "unsupported",
+     "corrected_claim": "Only the single words are verified in Hultzsch's synoptical text: Shahbazgarhi 'Gamdharanam' and Mansehra 'Gadharana'. I could not verify the 'Yona-Kamboya-' / 'Yona-Kamboja-' prefixes for RE V in the portions I read (I only saw Yona-Kamboyeshu in RE XIII), nor the word-index line references 'V, 12' / 'V, 22' or page numbers (the Shahbazgarhi text begins p. 50 and Mansehra p. 71 per the table of contents). Quote only the verified words, and cite the Synoptical Texts appendix (Fifth Rock Edict) unless you check the page images for the full phrase and line numbers.",
+     "source": "https://archive.org/stream/InscriptionsOfAsoka.NewEditionByE.Hultzsch/HultzschCorpusAsokaSearchable_djvu.txt"
+    },
+    {
+     "claim": "QUOTE: 'Among the Yonas, Kambojas, and Gandharas' from Hultzsch 1925 translation of RE V (Kalsi version)",
+     "verdict": "unsupported",
+     "corrected_claim": "I could not locate this wording in Hultzsch. A Wikipedia summary renders the passage as 'the Greeks, Kambojas, and Gandharas', and V. A. Smith's translation names the Yavanas, Kambojas, Gandharas, Rashtrikas, Pitinikas. Hultzsch's own translation wording and page remain unchecked; do not attribute this exact string to him. Use the verified transliterated word and a paraphrase, or check the translation page image directly.",
+     "source": "https://en.wikipedia.org/wiki/Major_Rock_Edicts ; https://puratattva.in/the-mauryas-13/"
+    }
+   ]
+  }
+ }
+]

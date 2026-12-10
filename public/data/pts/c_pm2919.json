@@ -1,0 +1,18 @@
+{
+ "id": "c_pm2919",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1123\\PM_2919\\PM_2919_Project1.asc",
+ "totalPoints": 8452252,
+ "kept": 30000,
+ "size_mm": [
+  338.8,
+  458,
+  180.8
+ ],
+ "parts": [
+  {
+   "file": "c_pm2919-0.js",
+   "count": 30000,
+   "bytes": 240097
+  }
+ ]
+}

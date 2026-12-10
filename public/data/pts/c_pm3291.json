@@ -1,0 +1,18 @@
+{
+ "id": "c_pm3291",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1111\\PM_3291\\PM_3291_Project1.asc",
+ "totalPoints": 2200998,
+ "kept": 30000,
+ "size_mm": [
+  114.6,
+  75.6,
+  81.6
+ ],
+ "parts": [
+  {
+   "file": "c_pm3291-0.js",
+   "count": 30000,
+   "bytes": 240097
+  }
+ ]
+}

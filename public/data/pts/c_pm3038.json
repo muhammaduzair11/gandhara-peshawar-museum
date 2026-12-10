@@ -1,0 +1,18 @@
+{
+ "id": "c_pm3038",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1123\\PM_3038\\PM_3038_Project1.asc",
+ "totalPoints": 21043961,
+ "kept": 30000,
+ "size_mm": [
+  1046,
+  424.8,
+  404.9
+ ],
+ "parts": [
+  {
+   "file": "c_pm3038-0.js",
+   "count": 30000,
+   "bytes": 240097
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+release/
+handoff/
+hosting/public/
+hosting/.dev.vars
+.wrangler/
+.vercel/
+.env
+.env.*
+map-preview.png

@@ -1,0 +1,18 @@
+{
+ "id": "c_zardheri",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1116\\Zar Dheri_001\\Zar Dheri_001_all_Project1.asc",
+ "totalPoints": 22081495,
+ "kept": 30000,
+ "size_mm": [
+  1907.5,
+  2657.4,
+  1187.5
+ ],
+ "parts": [
+  {
+   "file": "c_zardheri-0.js",
+   "count": 30000,
+   "bytes": 240099
+  }
+ ]
+}

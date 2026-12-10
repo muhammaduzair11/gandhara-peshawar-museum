@@ -1,0 +1,23 @@
+{
+ "id": "pm2981",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1123\\PM_2981\\PM_2981_Project1.asc",
+ "totalPoints": 3805835,
+ "kept": 240000,
+ "size_mm": [
+  186.5,
+  330,
+  81.1
+ ],
+ "parts": [
+  {
+   "file": "pm2981-0.js",
+   "count": 120000,
+   "bytes": 960095
+  },
+  {
+   "file": "pm2981-1.js",
+   "count": 120000,
+   "bytes": 960095
+  }
+ ]
+}

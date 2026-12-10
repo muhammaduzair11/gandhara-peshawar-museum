@@ -1,0 +1,350 @@
+{
+ "hall-exterior": {
+  "w": 2400,
+  "h": 1600,
+  "kb": 454,
+  "src": "ALL IMAGES\\peshawar mus\\IMG_2289.jpg"
+ },
+ "hall-exterior-2": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 167,
+  "src": "ALL IMAGES\\peshawar mus\\IMG_2287.jpg"
+ },
+ "hall-main": {
+  "w": 2200,
+  "h": 1467,
+  "kb": 245,
+  "src": "ALL IMAGES\\peshawar mus\\IMG_2227.jpg"
+ },
+ "hall-gallery": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 66,
+  "src": "ALL IMAGES\\peshawar mus\\IMG_2254.jpg"
+ },
+ "hall-stupa": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 94,
+  "src": "ALL IMAGES\\peshawar mus\\IMG_2247.jpg"
+ },
+ "bust": {
+  "w": 2200,
+  "h": 1467,
+  "kb": 73,
+  "src": "ALL IMAGES\\peshawar mus\\IMG_2162.jpg"
+ },
+ "head-dark": {
+  "w": 1400,
+  "h": 2100,
+  "kb": 49,
+  "src": "ALL IMAGES\\peshawar mus\\IMG_2190.jpg"
+ },
+ "standing-flask": {
+  "w": 1400,
+  "h": 933,
+  "kb": 71,
+  "src": "all-shao\\20日白沙瓦博物馆展厅\\DSC_3580.JPG"
+ },
+ "stucco-head": {
+  "w": 1400,
+  "h": 933,
+  "kb": 33,
+  "src": "all-shao\\22日白沙瓦博物馆展厅\\asim-Nikon\\DSC_9083.JPG"
+ },
+ "stucco-head-front": {
+  "w": 1200,
+  "h": 800,
+  "kb": 20,
+  "src": "all-shao\\22日白沙瓦博物馆展厅\\IMG_8266.JPG"
+ },
+ "relief-parinirvana": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 85,
+  "src": "ALL IMAGES\\peshawar mus\\IMG_2172.jpg"
+ },
+ "relief-family": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 63,
+  "src": "ALL IMAGES\\peshawar mus\\IMG_2176.jpg"
+ },
+ "relief-tree": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 93,
+  "src": "ALL IMAGES\\peshawar mus\\IMG_2217.jpg"
+ },
+ "miracle-case": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 56,
+  "src": "all-shao\\14日白沙瓦博物馆大神变像\\IMG_5781.JPG"
+ },
+ "miracle-gold": {
+  "w": 1800,
+  "h": 1200,
+  "kb": 158,
+  "src": "all-shao\\14日白沙瓦博物馆大神变像\\IMG_5808.JPG"
+ },
+ "miracle-red": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 117,
+  "src": "all-shao\\14日白沙瓦博物馆大神变像\\IMG_5804.JPG"
+ },
+ "miracle-arch": {
+  "w": 1800,
+  "h": 1200,
+  "kb": 121,
+  "src": "all-shao\\20日白沙瓦博物馆展厅\\asim-nikon\\DSC_8820.JPG"
+ },
+ "miracle-seated": {
+  "w": 1400,
+  "h": 933,
+  "kb": 120,
+  "src": "all-shao\\20日白沙瓦博物馆展厅\\canon\\IMG_7684.JPG"
+ },
+ "asi-1911-title": {
+  "w": 1400,
+  "h": 2155,
+  "kb": 117,
+  "src": "book scan\\Archaeological survey of India (1905-1906\\Archaeological survey of India (1910-1911)\\archaeological survey of india 1911-12\\202411221311300001A.jpg"
+ },
+ "asi-1909-title": {
+  "w": 1400,
+  "h": 2106,
+  "kb": 107,
+  "src": "book scan\\Archaeological survey of India (1909-1910\\5.jpg"
+ },
+ "asi-sahribahlol": {
+  "w": 1500,
+  "h": 2362,
+  "kb": 484,
+  "src": "book scan\\Archaelogical survey of india 1911-1912\\55.jpg"
+ },
+ "asi-takhtibahi-plan": {
+  "w": 1784,
+  "h": 2418,
+  "kb": 361,
+  "src": "book scan\\Archaelogical survey of india 1911-1912\\45.jpg"
+ },
+ "asi-shahji-plan": {
+  "w": 1800,
+  "h": 1716,
+  "kb": 98,
+  "src": "book scan\\Archaeological survey of India (1905-1906\\Archaeological survey of India (1910-1911)\\23.jpg"
+ },
+ "asi-sahribahlol-plan": {
+  "w": 1800,
+  "h": 1352,
+  "kb": 171,
+  "src": "book scan\\Archaeological survey of India (1909-1910\\202411221434000001A.jpg"
+ },
+ "asi-kafirkot": {
+  "w": 1400,
+  "h": 2192,
+  "kb": 271,
+  "src": "book scan\\Archaelogical survey of india 1911-1912\\52.jpg"
+ },
+ "tb-ridge": {
+  "w": 2400,
+  "h": 1600,
+  "kb": 440,
+  "src": "ALL IMAGES\\Takhat-i-bhai\\IMG_1175.jpg"
+ },
+ "tb-aerial": {
+  "w": 2200,
+  "h": 1650,
+  "kb": 370,
+  "src": "ALL IMAGES\\Takhat-i-bhai\\DJI_0218.jpg"
+ },
+ "tb-chapels": {
+  "w": 2000,
+  "h": 1333,
+  "kb": 237,
+  "src": "ALL IMAGES\\Takhat-i-bhai\\IMG_0763.jpg"
+ },
+ "jg-aerial": {
+  "w": 1800,
+  "h": 1350,
+  "kb": 379,
+  "src": "ALL IMAGES\\jamal ghari\\DJI_0036.jpg"
+ },
+ "butkara-sky": {
+  "w": 2000,
+  "h": 1333,
+  "kb": 384,
+  "src": "ALL IMAGES\\Butkara\\3G0A0966.jpg"
+ },
+ "gumbatuna": {
+  "w": 1800,
+  "h": 1200,
+  "kb": 256,
+  "src": "ALL IMAGES\\Gumbatuna\\3G0A0393.jpg"
+ },
+ "amluk-peaks": {
+  "w": 2200,
+  "h": 1467,
+  "kb": 394,
+  "src": "ALL IMAGES\\Amlok Darra\\3G0A9895.jpg"
+ },
+ "jahanabad": {
+  "w": 1600,
+  "h": 1200,
+  "kb": 291,
+  "src": "ALL IMAGES\\Jahanabad\\DJI_0079.jpg"
+ },
+ "shapola": {
+  "w": 1600,
+  "h": 1200,
+  "kb": 253,
+  "src": "ALL IMAGES\\Khyber Shapola stup\\DJI_0103.jpg"
+ },
+ "nimogram": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 263,
+  "src": "ALL IMAGES\\Nimogram\\3G0A0658.jpg"
+ },
+ "asc-stupa": {
+  "w": 2000,
+  "h": 1333,
+  "kb": 450,
+  "src": "Excavations\\Abba Sahib Cheena 2020-21\\Excavation ASC 2020 21\\5\\DSC_2576.JPG"
+ },
+ "asc-courtyard": {
+  "w": 2000,
+  "h": 1333,
+  "kb": 483,
+  "src": "Excavations\\Abba Sahib Cheena 2020-21\\Artifacts photography\\Fresco\\edited paintings and\\general view asc\\102D7200\\DSC_7189.JPG"
+ },
+ "asc-stair": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 266,
+  "src": "Excavations\\Abba Sahib Cheena 2020-21\\Excavation ASC 2020 21\\5\\DSC_2542.JPG"
+ },
+ "akd-scaffold": {
+  "w": 2000,
+  "h": 1333,
+  "kb": 351,
+  "src": "Excavations\\Amluk Dara 2019-20\\AKD Excavation Daily Photographs 2019\\Restoration\\Dome\\Druing\\15 Feb 2020\\IMG_7423.JPG"
+ },
+ "akd-drum": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 267,
+  "src": "Excavations\\Amluk Dara 2019-20\\AKD Excavation Daily Photographs 2019\\Restoration\\Upper Drum\\During\\22 Feb 2020\\IMG_8523.JPG"
+ },
+ "akd-dig": {
+  "w": 1600,
+  "h": 1067,
+  "kb": 160,
+  "src": "ALL IMAGES\\Amlok Darra\\3G0A9600.jpg"
+ },
+ "asc-chatra": {
+  "w": 1400,
+  "h": 933,
+  "kb": 89,
+  "src": "Excavations\\Abba Sahib Cheena 2020-21\\Artifacts photography\\Chatras-ASC\\DSC_3504.JPG"
+ },
+ "asc-relief": {
+  "w": 1400,
+  "h": 933,
+  "kb": 91,
+  "src": "Excavations\\Abba Sahib Cheena 2020-21\\Artifacts photography\\Artifacts\\1410.JPG"
+ },
+ "asc-foliate": {
+  "w": 1400,
+  "h": 933,
+  "kb": 41,
+  "src": "Excavations\\Abba Sahib Cheena 2020-21\\Artifacts photography\\Artifacts\\339.JPG"
+ },
+ "asc-scroll": {
+  "w": 1400,
+  "h": 933,
+  "kb": 68,
+  "src": "Excavations\\Abba Sahib Cheena 2020-21\\Artifacts photography\\Artifacts\\444.JPG"
+ },
+ "akd-pigment": {
+  "w": 1100,
+  "h": 1106,
+  "kb": 59,
+  "src": "Excavations\\Amluk Dara 2019-20\\Catalouge images\\534.JPG"
+ },
+ "akd-stucco-head": {
+  "w": 1100,
+  "h": 1333,
+  "kb": 81,
+  "src": "Excavations\\Amluk Dara 2019-20\\Catalouge images\\480.JPG"
+ },
+ "v-takhtibahi": {
+  "kb": 381,
+  "src": "01Takht-i-Bahi.mp4",
+  "ss": 21.9,
+  "t": 2.1
+ },
+ "v-jamalgarhi": {
+  "kb": 368,
+  "src": "Jamal garhi promo.mp4",
+  "ss": 29,
+  "t": 1.6
+ },
+ "v-butkara": {
+  "kb": 405,
+  "src": "Butkara promo.mp4",
+  "ss": 12,
+  "t": 3.3
+ },
+ "v-nimogram": {
+  "kb": 363,
+  "src": "nimogram promo.mp4",
+  "ss": 15.6,
+  "t": 3.5
+ },
+ "v-gumbatuna": {
+  "kb": 361,
+  "src": "Gumbatuna promo.mp4",
+  "ss": 11.9,
+  "t": 3.4
+ },
+ "v-abbasahib": {
+  "kb": 357,
+  "src": "Abbasahib cheena promo.mp4",
+  "ss": 27.95,
+  "t": 2.4
+ },
+ "v-ranigat": {
+  "kb": 335,
+  "src": "Rani Gat promo.mp4",
+  "ss": 26.05,
+  "t": 2.4
+ },
+ "v-jahanabad": {
+  "kb": 196,
+  "src": "Jahanabad promo.mp4",
+  "ss": 22,
+  "t": 1.9
+ },
+ "v-azizdheri": {
+  "kb": 1135,
+  "src": "02Aziz dheri promo.mp4",
+  "ss": 21.9,
+  "t": 4.5
+ },
+ "v-saidusharif": {
+  "kb": 298,
+  "src": "saidu sharif stupa promo.mp4",
+  "ss": 19.35,
+  "t": 2.4
+ },
+ "v-odigram": {
+  "kb": 345,
+  "src": "ordigram promo.mp4",
+  "ss": 15.6,
+  "t": 3.5
+ }
+}

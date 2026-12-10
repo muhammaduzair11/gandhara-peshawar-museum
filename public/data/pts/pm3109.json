@@ -1,0 +1,23 @@
+{
+ "id": "pm3109",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1124\\PM_3109\\PM_3109_Project1.asc",
+ "totalPoints": 2882116,
+ "kept": 300000,
+ "size_mm": [
+  221.3,
+  316.8,
+  147.4
+ ],
+ "parts": [
+  {
+   "file": "pm3109-0.js",
+   "count": 150000,
+   "bytes": 1200095
+  },
+  {
+   "file": "pm3109-1.js",
+   "count": 150000,
+   "bytes": 1200095
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "c_pm3084",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1126\\PM_3084\\PM_3084_Project1.asc",
+ "totalPoints": 24615952,
+ "kept": 30000,
+ "size_mm": [
+  1492.6,
+  503,
+  336.1
+ ],
+ "parts": [
+  {
+   "file": "c_pm3084-0.js",
+   "count": 30000,
+   "bytes": 240097
+  }
+ ]
+}

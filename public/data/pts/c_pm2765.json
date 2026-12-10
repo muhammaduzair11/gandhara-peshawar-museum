@@ -1,0 +1,18 @@
+{
+ "id": "c_pm2765",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1117\\PM_2765\\PM_2765_Project1.asc",
+ "totalPoints": 13275912,
+ "kept": 30000,
+ "size_mm": [
+  445.2,
+  554.7,
+  227.9
+ ],
+ "parts": [
+  {
+   "file": "c_pm2765-0.js",
+   "count": 30000,
+   "bytes": 240097
+  }
+ ]
+}

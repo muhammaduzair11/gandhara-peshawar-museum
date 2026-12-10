@@ -1,0 +1,18 @@
+{
+ "id": "c_pm2838",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1120\\PM_2838\\PM_2838_Project1.asc",
+ "totalPoints": 3740321,
+ "kept": 30000,
+ "size_mm": [
+  244.2,
+  355.2,
+  116.7
+ ],
+ "parts": [
+  {
+   "file": "c_pm2838-0.js",
+   "count": 30000,
+   "bytes": 240097
+  }
+ ]
+}

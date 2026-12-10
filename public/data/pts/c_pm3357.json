@@ -1,0 +1,18 @@
+{
+ "id": "c_pm3357",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1121\\PM_3357\\PM_3357_Project1.asc",
+ "totalPoints": 1134898,
+ "kept": 30000,
+ "size_mm": [
+  169.8,
+  116.4,
+  102
+ ],
+ "parts": [
+  {
+   "file": "c_pm3357-0.js",
+   "count": 30000,
+   "bytes": 240097
+  }
+ ]
+}

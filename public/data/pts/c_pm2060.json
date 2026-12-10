@@ -1,0 +1,18 @@
+{
+ "id": "c_pm2060",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1126\\PM_2060\\PM_2060_Project1.asc",
+ "totalPoints": 2075287,
+ "kept": 30000,
+ "size_mm": [
+  267.8,
+  154.5,
+  67.8
+ ],
+ "parts": [
+  {
+   "file": "c_pm2060-0.js",
+   "count": 30000,
+   "bytes": 240097
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "c_pm2754",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1116\\PM_2754\\PM_2754_Project1.asc",
+ "totalPoints": 9945457,
+ "kept": 30000,
+ "size_mm": [
+  514.2,
+  452.5,
+  513.9
+ ],
+ "parts": [
+  {
+   "file": "c_pm2754-0.js",
+   "count": 30000,
+   "bytes": 240097
+  }
+ ]
+}

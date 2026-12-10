@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Gandhara, Peshawar Museum</title>
+<meta name="description" content="Stories from the Gandhara collection of the Peshawar Museum, drawn from 3D scans of the sculpture.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="pre">
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="grain" aria-hidden="true"></div>
+
+<div id="loader" role="status" aria-live="polite">
+  <div class="ld">
+    <p class="ld-mark">Peshawar Museum</p>
+    <p class="ld-k" aria-hidden="true">𐨒𐨎𐨢𐨪</p>
+    <p class="ld-n"><span id="ld-n">0</span> measured points loaded</p>
+    <div class="ld-bar"><i id="ld-bar"></i></div>
+    <div class="ld-go" data-lenis-prevent-touch>
+      <button id="enter-sound" type="button" disabled>Enter with sound</button>
+      <button id="enter" type="button" disabled>Enter</button>
+    </div>
+    <p class="ld-tip">Scroll to begin. Best on a large screen.</p>
+  </div>
+  <p class="ld-proto">Prototype for internal review · December 2026</p>
+</div>
+
+<header class="bar">
+  <a class="mark" href="#top" data-go="top"><span>Peshawar Museum</span><span class="mark-ur" lang="ur" data-note="Urdu: needs native review">پشاور عجائب گھر</span></a>
+  <button id="sound" class="snd" type="button" aria-pressed="false"><span class="snd-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="snd-l">Sound</span></button>
+</header>
+
+<nav class="idx" aria-label="Chapters">
+  <a href="#crossroads" data-go="crossroads"><span>The Crossroads</span><b>𐩀</b></a>
+  <a href="#face" data-go="face"><span>A Face for the Buddha</span><b>𐩁</b></a>
+  <a href="#colossus" data-go="colossus"><span>The Colossus</span><b>𐩂</b></a>
+  <a href="#stories" data-go="stories"><span>Stories in Stone</span><b>𐩃</b></a>
+  <a href="#sites" data-go="sites"><span>Where They Were Found</span><b>𐩃𐩀</b></a>
+  <a href="#gallery" data-go="gallery"><span>Ground to Gallery</span><b>𐩃𐩁</b></a>
+  <a href="#light" data-go="light"><span>A Museum of Light</span><b>𐩃𐩂</b></a>
+</nav>
+
+<!-- the chapter rail: fills as the chapter scrolls, with a mark for each step of the story -->
+<div class="prog" aria-hidden="true">
+  <p class="prog-l"><b class="prog-k"></b><span class="prog-t">Gandhara</span></p>
+  <div class="prog-tr"><i class="prog-f"></i></div>
+  <p class="prog-n"><span class="prog-nx">Next</span><span class="prog-nt">The Crossroads</span></p>
+</div>
+
+<div id="cur" aria-hidden="true"><i class="cur-ring"></i><span class="cur-l"></span></div>
+
+<main>
+
+<!-- PROLOGUE, I and II share one pinned stage: the title turns to dust, the dust becomes the map, the map becomes a face -->
+<section id="top" class="ch" data-scene="morph" style="--len:1400">
+  <div class="stage">
+    <svg id="map" class="map" aria-hidden="true"></svg>
+    <span id="crossroads" class="anchor"></span><span id="face" class="anchor"></span>
+
+    <div class="hero-in beat keep" data-ch="hero" data-in="0" data-out=".45">
+      <p class="hero-k" lang="pra-Khar" title="Gandhara, written in Kharosthi" data-note="Kharosthi: stem spelled as in Ashoka's edict at Shahbazgarhi (Gamdhara-)">𐨒𐨎𐨢𐨪</p>
+      <h1 id="title">Gandhara</h1>
+      <p class="hero-ur" lang="ur" data-note="Urdu: needs native review">گندھارا</p>
+    </div>
+    <p class="hw hw1 beat keep" data-ch="hero" data-in="0" data-out=".4">Roads</p>
+    <p class="hw hw2 beat keep" data-ch="hero" data-in="0" data-out=".4">Faith</p>
+    <p class="hw hw3 beat keep" data-ch="hero" data-in="0" data-out=".4">Stone</p>
+    <p class="hero-sub beat keep" data-ch="hero" data-in="0" data-out=".3">Stories from the Gandhara collection of the Peshawar Museum, drawn from 3D scans of the sculpture</p>
+    <p class="cue beat keep" data-ch="hero" data-in="0" data-out=".25"><span>Scroll</span><i></i></p>
+
+    <header class="beat chap l" data-ch="cross" data-in="0" data-out=".07"><p class="kh">𐩀</p><h2>The Crossroads</h2></header>
+    <div class="beat l low scrim" data-ch="cross" data-in=".07" data-out=".16"><p>For more than a thousand years, the valley of Peshawar lay where the roads of Asia met.</p></div>
+    <div class="beat l low scrim" data-ch="cross" data-in=".16" data-out=".25"><p>This was Gandhara: the plain where the Kabul River runs down to the Indus, and the hill valleys around it.</p></div>
+    <div class="beat l low scrim route" data-ch="cross" data-in=".25" data-out=".37" data-route="persia"><p class="when">c. 518 BCE</p><p>At Behistun, Darius I of Persia names Gandhara among the lands he rules.</p></div>
+    <div class="beat l low scrim route" data-ch="cross" data-in=".37" data-out=".49" data-route="alexander"><p class="when">327–326 BCE</p><p>Alexander’s generals take Pushkalavati, near Charsadda, and bridge the Indus near Hund.</p></div>
+    <div class="beat l low scrim route" data-ch="cross" data-in=".49" data-out=".61" data-route="ashoka"><p class="when">Mid-3rd century BCE</p><p>Ashoka has his edicts cut into boulders at Shahbazgarhi and Mansehra, in Kharosthi: his only rock edicts in that script.</p></div>
+    <div class="beat l low scrim route" data-ch="cross" data-in=".61" data-out=".73" data-route="kushan"><p class="when">c. 127 CE</p><p>Kanishka takes the Kushan throne. Purushapura, today’s Peshawar, is one of his capitals.</p></div>
+    <div class="beat l low scrim route" data-ch="cross" data-in=".73" data-out=".85" data-route="pilgrims"><p class="when">c. 400 and c. 630 CE</p><p>The monks Faxian and Xuanzang walk from China and see the stupas. Xuanzang finds many monasteries already deserted.</p></div>
+    <blockquote class="beat r scrim quote" data-ch="cross" data-in=".86" data-out=".97"><p>“…not one comparable to this in solemn beauty and majestic grandeur.”</p><footer>Faxian, on the great stupa of Kanishka at Purushapura. Translated by James Legge, 1886</footer></blockquote>
+    <div class="legend beat" data-ch="cross" data-in=".2" data-out=".9" role="group" aria-label="Replay a route on the map">
+      <button type="button" data-route="persia">Persia<span>518 BCE</span></button>
+      <button type="button" data-route="alexander">Alexander<span>326 BCE</span></button>
+      <button type="button" data-route="ashoka">Ashoka<span>250 BCE</span></button>
+      <button type="button" data-route="kushan">Kushans<span>127 CE</span></button>
+      <button type="button" data-route="pilgrims">Pilgrims<span>400 CE</span></button>
+    </div>
+
+    <div class="beat c top" data-ch="face" data-in="0" data-out=".1"><p class="big">Out of these meetings came a new art.</p></div>
+    <header class="beat chap l" data-ch="face" data-in=".1" data-out=".2"><p class="kh">𐩁</p><h2>A Face for the Buddha</h2></header>
+    <div class="beat l" data-ch="face" data-in=".2" data-out=".31"><p>Gandharan sculptors were among the first to give the Buddha a human form.</p></div>
+    <div class="beat r" data-ch="face" data-in=".31" data-out=".42"><p>Wavy hair, a straight nose, a robe in heavy folds: a language learned from the Greek and Roman world, carved in local grey schist.</p></div>
+    <div class="hs beat" data-ch="face" data-in=".42" data-out=".52" data-hs="0"><i></i><p><b>Ushnisha</b>The rise on the crown of the head, a sign of the Buddha’s wisdom, here wrapped in waves of hair.</p></div>
+    <div class="hs beat" data-ch="face" data-in=".52" data-out=".62" data-hs="1"><i></i><p><b>Downcast eyes</b>Half closed, turned inward in meditation.</p></div>
+    <div class="hs beat left" data-ch="face" data-in=".62" data-out=".72" data-hs="2"><i></i><p><b>Long earlobes</b>Stretched by the heavy jewels he wore as a prince, before he gave them up.</p></div>
+    <div class="beat l" data-ch="face" data-in=".72" data-out=".88">
+      <p class="obj">Head of the Buddha</p>
+      <dl class="data"><dt>Scan</dt><dd>PM-2870</dd><dt>Measured</dt><dd>5,362,321 points</dd><dt>Drawn here</dt><dd data-drawn="pm2870">120,000 points</dd></dl>
+      <p class="hint"><span class="only-fine">Run your cursor over the stone.</span><span class="only-touch">Touch the stone.</span> It comes apart like dust, and settles again.</p>
+    </div>
+  </div>
+</section>
+
+<!-- III -->
+<section id="colossus" class="ch" data-scene="colossus" style="--len:680">
+  <div class="stage">
+    <header class="beat chap l" data-in="0" data-out=".1"><p class="kh">𐩂</p><h2>The Colossus</h2></header>
+    <div class="beat c scrim" data-in=".1" data-out=".2"><p class="big">Some of them were giants.</p></div>
+    <div class="beat l" data-in=".2" data-out=".31">
+      <p>A standing Buddha, 2.65 metres tall as scanned.</p>
+      <dl class="data" data-note="PM-2857: the Vienna WHAV archive and the Bonn 2008 Gandhara catalogue (p. 165) record a standing Buddha from Sahri Bahlol, dug 1909–10, 259 × 110 × 63 cm. Confirm in the register before naming it"><dt>Scan</dt><dd>PM-2857</dd><dt>Measured</dt><dd>5,768,407 points</dd><dt>Drawn here</dt><dd data-drawn="pm2857">640,000 points</dd></dl>
+    </div>
+    <div class="beat l" data-in=".31" data-out=".43"><p>The pole beside it is two metres long, banded every half metre: the archaeologist’s measure of scale.</p></div>
+    <div class="beat c scrim" data-in=".5" data-out=".6"><p class="big">They were not always grey.</p></div>
+    <div class="beat r" data-in=".6" data-out=".72"><p>Gandharan sculpture was painted, and often gilded. Traces of colour and gold leaf survive on pieces in museums today.</p></div>
+    <div class="beat r ev" data-in=".72" data-out=".9">
+      <div class="pair">
+        <img src="media/miracle-gold.webp" width="1800" height="1200" alt="Detail of a carved stele with flecks of gold leaf on the stone" loading="lazy">
+        <img src="media/miracle-red.webp" width="1600" height="1067" alt="Detail of the same stele with traces of red pigment" loading="lazy">
+      </div>
+      <p class="fine" data-note="Object number of the Great Miracle stele to add; photographs from the 2024 Chinese team folder">Gold leaf and red pigment on a stele of the Great Miracle at Shravasti, in the Peshawar Museum. Photographed in 2024; not yet scientifically analysed.</p>
+    </div>
+    <div class="beat b br paint" data-in=".62" data-out=".9">
+      <p class="hint"><span class="only-fine">Draw across the stone</span><span class="only-touch">Drag across the stone</span> to lay gold leaf where it may once have been.</p>
+      <p class="fine">An imaginative reconstruction, not a study of this sculpture.</p>
+    </div>
+  </div>
+</section>
+
+<!-- IV -->
+<section id="stories" class="ch" data-scene="reliefs" style="--len:700">
+  <div class="stage">
+    <header class="beat chap l" data-in="0" data-out=".08"><p class="kh">𐩃</p><h2>Stories in Stone</h2></header>
+    <div class="beat l" data-in=".08" data-out=".18"><p>Around the stupas, the Buddha’s life was told in panels of stone.</p></div>
+    <div class="beat l" data-in=".18" data-out=".28"><p>His birth from Queen Maya’s right side. The Great Departure from the palace. The First Sermon in the Deer Park. His passing into parinirvana.</p></div>
+    <div class="beat b tip" data-in=".28" data-out=".45"><p class="hint"><span class="only-fine">Move the light.</span><span class="only-touch">Drag to move the light.</span> Archaeologists photograph carving under a low, raking lamp: it shows what flat light hides.</p></div>
+    <div class="beat r rc" data-in=".3" data-out=".45"><p class="obj">Seated Buddha with attendants</p><dl class="data"><dt>Scan</dt><dd>PM-2919</dd><dt>Size</dt><dd>46 × 32 cm</dd><dt>Measured</dt><dd>8,452,252 points</dd></dl></div>
+    <div class="beat r rc" data-in=".47" data-out=".62"><p class="obj">Relief panel</p><dl class="data"><dt>Scan</dt><dd>PM-2763</dd><dt>Size</dt><dd>20 × 54 cm</dd><dt>Measured</dt><dd>7,142,453 points</dd></dl></div>
+    <div class="beat r rc" data-in=".64" data-out=".79"><p class="obj">Relief panel</p><dl class="data"><dt>Scan</dt><dd>PM-2981</dd><dt>Size</dt><dd>19 × 33 cm</dd><dt>Measured</dt><dd>3,805,835 points</dd></dl></div>
+    <div class="beat r rc" data-in=".81" data-out=".97"><p class="obj">Relief with a seated Buddha</p><dl class="data"><dt>Scan</dt><dd>PM-3109</dd><dt>Size</dt><dd>23 × 25 cm</dd><dt>Measured</dt><dd>2,882,116 points</dd></dl></div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Reliefs in the galleries">
+  <div class="strip-in">
+    <p class="strip-lead">In the galleries, the stories go on, panel after panel.</p>
+    <figure class="print dark" data-gl="print"><img src="media/relief-parinirvana.webp" width="1600" height="1067" alt="Relief of the parinirvana, the Buddha’s passing, with mourning figures" loading="lazy"><figcaption>The parinirvana, the Buddha’s passing</figcaption></figure>
+    <figure class="print dark" data-gl="print"><img src="media/relief-family.webp" width="1600" height="1067" alt="Relief of a seated couple with children" loading="lazy"><figcaption>A seated couple with children</figcaption></figure>
+    <figure class="print dark" data-gl="print"><img src="media/relief-tree.webp" width="1600" height="1067" alt="Relief panel with figures beside a hut" loading="lazy"><figcaption>Figures beside a hut</figcaption></figure>
+  </div>
+</section>
+
+<!-- V -->
+<section id="sites" class="ch" data-scene="ribbon" style="--len:750">
+  <div class="stage">
+    <header class="beat chap l" data-in="0" data-out=".07"><p class="kh">𐩃𐩀</p><h2>Where They Were Found</h2></header>
+    <div class="beat l" data-in=".07" data-out=".15"><p>Every Gandharan piece came out of the ground somewhere: a monastery on a ridge, a stupa in a valley.</p></div>
+    <div class="site-label" aria-live="polite"><p class="sl-name"></p><p class="sl-meta"></p></div>
+    <div class="beat r site-note" data-site="v-takhtibahi"><p>Takht-i-Bahi has been on the UNESCO World Heritage List since 1980, together with the remains of Sahri Bahlol nearby.</p></div>
+    <div class="beat r site-note" data-site="v-abbasahib"><p>The Directorate excavated Abba Sahib Cheena in 2020–21.</p></div>
+    <div class="beat c" data-in=".91" data-out="1"><p class="big sm">Ten sites from the Directorate’s films. Many more are recorded across Khyber Pakhtunkhwa.</p></div>
+  </div>
+</section>
+
+<section id="tear" class="ch" data-scene="tear" style="--len:280">
+  <div class="stage">
+    <figure class="tearfig" data-gl="tear" data-src2="media/hall-exterior.webp"><img src="media/tb-ridge.webp" width="2400" height="1600" alt="The ridge at Takht-i-Bahi, and below it the Victoria Memorial Hall in Peshawar"></figure>
+    <div class="beat c scrim" data-in=".04" data-out=".36"><p class="big">In 1907 the finds came down from the hills</p></div>
+    <div class="beat c scrim" data-in=".64" data-out="1"><p class="big">to a hall built in memory of a queen.</p></div>
+  </div>
+</section>
+
+<!-- VI -->
+<section id="gallery" class="paper" data-gl="paper">
+  <div class="pw">
+    <header class="p-head"><p class="kh">𐩃𐩁</p><h2>Ground to Gallery</h2><p class="p-sub">How the finds reached Peshawar, and how the digging goes on.</p></header>
+
+    <div class="p-1907">
+      <p class="yr" aria-hidden="true">1907</p>
+      <div class="p-tx">
+        <p class="lead">The Peshawar Museum opened in November 1907, in the Victoria Memorial Hall.</p>
+        <p>The hall was built in memory of Queen Victoria. It cost Rs 60,000: Rs 45,000 subscribed by the public and Rs 15,000 from the Director General of Archaeology in India.</p>
+        <p>Its early galleries held finds from Sahri Bahlol, Takht-i-Bahi and Shah-ji-ki-Dheri. Finds from Jamal Garhi followed.</p>
+      </div>
+      <figure class="print f-hall" data-gl="print"><img src="media/hall-exterior-2.webp" width="1600" height="1067" alt="The Victoria Memorial Hall, home of the Peshawar Museum" loading="lazy"><figcaption>The Victoria Memorial Hall, Saddar, Peshawar</figcaption></figure>
+    </div>
+
+    <div class="p-arch">
+      <p class="lead">Every season of digging went into the annual reports of the Archaeological Survey of India, plan by plan.</p>
+      <div class="arch">
+        <figure class="print" data-gl="print"><img src="media/asi-1909-title.webp" width="1400" height="2106" alt="Title page of an annual report of the Archaeological Survey of India" loading="lazy"><figcaption>Annual report, 1909–10</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/asi-takhtibahi-plan.webp" width="1784" height="2418" alt="Survey plan of the monastery at Takht-i-Bahi" loading="lazy"><figcaption>Plan of Takht-i-Bahi</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/asi-shahji-plan.webp" width="1800" height="1716" alt="Survey plan of the excavations at Shah-ji-ki-Dheri" loading="lazy"><figcaption>Plan of Shah-ji-ki-Dheri</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/asi-sahribahlol-plan.webp" width="1800" height="1352" alt="Survey plan of the excavations at Sahri Bahlol" loading="lazy"><figcaption>Plan of Sahri Bahlol</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/asi-1911-title.webp" width="1400" height="2155" alt="Title page of a later annual report of the Archaeological Survey of India" loading="lazy"><figcaption>Annual report, 1911–12</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="p-kan">
+      <p class="k-word" aria-hidden="true">Kanishka</p>
+      <div class="p-tx">
+        <p class="lead">Outside Peshawar’s Ganj Gate, at Shah-ji-ki-Dheri, D. B. Spooner dug into the great stupa of Kanishka in 1908–09.</p>
+        <p data-note="Say 'the casket from the Kanishka stupa'. Confirm from the register whether the casket on display is the original or the British Museum replica of the 1960s">In its relic chamber lay a casket of gilded copper alloy. The Kharosthi inscription on it names the monastery of Kanishka. The relics were sent to Mandalay in 1910.</p>
+        <p class="aside">This was the stupa Faxian had praised fifteen centuries before.</p>
+      </div>
+    </div>
+
+    <div class="p-hall">
+      <div class="p-tx">
+        <p class="lead">British and Mughal in style: two storeys, four cupolas.</p>
+        <p>The museum has been extended three times, in 1969–70, 1974–75 and 2004–05. It is run today by the Directorate General of Archaeology and Museums, Khyber Pakhtunkhwa.</p>
+      </div>
+      <figure class="print" data-gl="print"><img src="media/hall-main.webp" width="2200" height="1467" alt="The main hall of the Peshawar Museum with its galleries" loading="lazy"><figcaption>The main hall</figcaption></figure>
+      <figure class="print" data-gl="print"><img src="media/hall-gallery.webp" width="1600" height="1067" alt="A gallery of Gandharan sculpture in the Peshawar Museum" loading="lazy"><figcaption>A gallery of Gandharan sculpture</figcaption></figure>
+    </div>
+
+    <div class="p-field">
+      <div class="p-tx">
+        <p class="lead">The digging goes on.</p>
+        <p>The Directorate still excavates across the province. It worked at Amluk Dara in Swat in 2019–20, and at Abba Sahib Cheena, also in Swat, in 2020–21. Its director called wall paintings found there the first intact frescoes at a Kushan-era Gandharan site.</p>
+        <p data-note="Sources: Dawn, 8 February 2021 (Abba Sahib Cheena); Daily Times / APP, 23 December 2021 (Mohmand survey). Amluk Dara 2019–20: cite the Directorate's excavation and conservation report">In December 2021 a survey of Mohmand district reported about 53 sites.</p>
+      </div>
+      <div class="field">
+        <figure class="print" data-gl="print"><img src="media/asc-stupa.webp" width="2000" height="1333" alt="Excavated stupa at Abba Sahib Cheena" loading="lazy"><figcaption>Abba Sahib Cheena, 2020–21</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/akd-scaffold.webp" width="2000" height="1333" alt="Conservation scaffolding on the stupa at Amluk Dara" loading="lazy"><figcaption>Amluk Dara, 2019–20</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/asc-courtyard.webp" width="2000" height="1333" alt="Excavated courtyard at Abba Sahib Cheena" loading="lazy"><figcaption>Abba Sahib Cheena</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/akd-drum.webp" width="1600" height="1067" alt="Stone drum of the stupa at Amluk Dara" loading="lazy"><figcaption>Amluk Dara</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/asc-stair.webp" width="1600" height="1067" alt="Excavated stair at Abba Sahib Cheena" loading="lazy"><figcaption>Abba Sahib Cheena</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/akd-dig.webp" width="1600" height="1067" alt="Excavation trench at Amluk Dara" loading="lazy"><figcaption>Amluk Dara</figcaption></figure>
+      </div>
+      <div class="finds">
+        <figure class="print" data-gl="print"><img src="media/asc-chatra.webp" width="1400" height="933" alt="Fragment of a stone umbrella" loading="lazy"><figcaption>Umbrella fragment</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/asc-relief.webp" width="1400" height="933" alt="Carved relief fragment" loading="lazy"><figcaption>Relief fragment</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/asc-foliate.webp" width="1400" height="933" alt="Fragment with leaf carving" loading="lazy"><figcaption>Leaf carving</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/asc-scroll.webp" width="1400" height="933" alt="Fragment with a carved scroll" loading="lazy"><figcaption>Carved scroll</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/akd-pigment.webp" width="1100" height="1106" alt="Fragment with traces of pigment" loading="lazy"><figcaption>Pigment traces</figcaption></figure>
+        <figure class="print" data-gl="print"><img src="media/akd-stucco-head.webp" width="1100" height="1333" alt="Stucco head found in excavation" loading="lazy"><figcaption>Stucco head</figcaption></figure>
+      </div>
+      <p class="fine finds-cap">Finds from the Directorate’s recent excavations in Swat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VII -->
+<section id="light" class="light">
+  <div class="lw">
+    <header class="l-head"><p class="kh">𐩃𐩂</p><h2>A Museum of Light</h2>
+      <p class="lead" data-note="Scan partner and dates to be credited once confirmed">Every object here was scanned in the Peshawar Museum, point by point. Together they are the first rooms of a digital museum.</p></header>
+    <div class="grid" id="grid"></div>
+    <p class="fine grid-note">Each drawn from 30,000 of its measured points. Heights are taken from the scans. <span class="only-fine">Hover to turn an object.</span><span class="only-touch">Tap an object to turn it.</span></p>
+    <div class="next">
+      <h3>What comes next</h3>
+      <div class="next-cols">
+        <div><h4>The whole collection online</h4><p>Every object scanned, turnable and measurable on any phone, with its story and any known find-spot.</p></div>
+        <div><h4>Galleries of light</h4><p>The Colossus standing in light at full size. Reliefs under a raking lamp that visitors move themselves. Kharosthi that writes itself across the wall.</p></div>
+        <div><h4>Sites rebuilt where they stand</h4><p>Takht-i-Bahi and the stupas of Swat reconstructed in augmented reality, on the ground they came from.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIII: live visit tickets on Supabase -->
+<section id="plan" class="plan" aria-labelledby="plan-h">
+  <div class="lw">
+    <header class="l-head"><p class="kh">𐩃𐩃</p><h2 id="plan-h">Plan your visit</h2>
+      <p class="lead">Choose a day and an hour. Places left change live as others book.</p></header>
+    <p class="pv-here" aria-live="polite"></p>
+    <div class="pv">
+      <div class="pv-days" role="group" aria-label="Day"></div>
+      <div class="pv-slots" role="group" aria-label="Time"></div>
+      <div class="pv-row">
+        <div class="pv-qty"><button type="button" class="pv-minus" aria-label="One fewer">−</button><b>2</b><button type="button" class="pv-plus" aria-label="One more">+</button><span>people</span></div>
+        <button type="button" class="pv-book" disabled>Book</button>
+      </div>
+      <p class="pv-msg" aria-live="polite">Opening the booking desk…</p>
+      <p class="fine">Sample schedule, to be confirmed by the Directorate. No name or contact details are asked for; your tickets are kept in this browser.</p>
+    </div>
+    <div class="pv-tickets"></div>
+  </div>
+</section>
+
+<footer id="visit" class="visit">
+  <div class="vw">
+    <p class="v-name">Peshawar Museum</p>
+    <p class="v-ur" lang="ur" data-note="Urdu: needs native review">پشاور عجائب گھر</p>
+    <div class="v-cols">
+      <div><h3>Visit</h3><p>Victoria Memorial Hall<br>Saddar, Peshawar<br>Khyber Pakhtunkhwa, Pakistan</p></div>
+      <div><h3>Run by</h3><p>Directorate General of Archaeology and Museums, Khyber Pakhtunkhwa</p><p><a href="https://kparchaeology.gkp.pk">kparchaeology.gkp.pk</a></p></div>
+      <div><h3>Credits</h3><p data-note="Add the scanning partner once rights are confirmed">Scans, photographs and films courtesy of the Directorate General of Archaeology and Museums, Khyber Pakhtunkhwa. Plans and title pages: annual reports of the Archaeological Survey of India. Faxian translated by James Legge, 1886. Map: Natural Earth.</p></div>
+    </div>
+    <p class="fine">Prototype for internal review, December 2026.</p>
+  </div>
+</footer>
+</main>
+<script src="app.js" defer></script>
+</body>
+</html>

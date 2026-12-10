@@ -1,0 +1,18 @@
+{
+ "id": "c_pm2784",
+ "source": "D:\\All copied data\\Extreme SSD data\\PeshawarMuseum_2\\1124\\PM_2784\\PM_2784_Project1.asc",
+ "totalPoints": 6371532,
+ "kept": 30000,
+ "size_mm": [
+  323.3,
+  398,
+  129
+ ],
+ "parts": [
+  {
+   "file": "c_pm2784-0.js",
+   "count": 30000,
+   "bytes": 240097
+  }
+ ]
+}
